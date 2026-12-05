@@ -1,0 +1,32 @@
+name: Daily eSIM Price Benchmark Refresh
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-dataset:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Refresh live CSV, JSON & README benchmark tables
+        run: python scripts/update_benchmark.py
+
+      - name: Commit updated dataset if changed
+        run: |
+          git config user.name "esim-home-benchmark-bot"
+          git config user.email "contact@esim-home.com"
+          git add data/esim_price_benchmark.csv data/esim_price_benchmark.json README.md
+          git diff --cached --quiet || git commit -m "chore(data): refresh live 95-country eSIM price benchmark ($(date -u +%Y-%m-%d))"
+          git push

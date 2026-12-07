@@ -3,7 +3,6 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Daily Auto-Update](https://img.shields.io/badge/Data-Updated%20Daily-10B981.svg)](https://esim-home.com/global-esim-price-index/)
 [![Routes Tracked](https://img.shields.io/badge/Destinations-95%20Routes%20(180%2B%20Countries)-2563EB.svg)](https://esim-home.com/api/esim-price-index.json)
-
 [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset%20Parquet-FFD21E.svg)](https://huggingface.co/datasets/zweier/global-esim-price-benchmark-2026)
 
 An open, daily-updated empirical dataset benchmarking **4,363 live prepaid international travel eSIM plans** across **95 single-country, regional, and global routes** (180+ countries & territories).
@@ -15,7 +14,6 @@ Maintained and published under **Creative Commons Attribution 4.0 (CC-BY-4.0)** 
 - **Live CSV Download**: https://esim-home.com/api/esim-price-index.csv
 - **Full Granular Plans API (4,363 Plans, No-Ref OpenAPI v1.1.1)**: https://esim-home.com/api/plans
 - **Remote MCP Server for AI Agents**: https://github.com/YANW-RGB/esim-home-mcp
-- 
 - **Hugging Face Dataset (Parquet Viewer)**: https://huggingface.co/datasets/zweier/global-esim-price-benchmark-2026
 - **Official MCP Directory Listing**: https://mcpservers.org/servers/yanw-rgb/esim-home-mcp
 

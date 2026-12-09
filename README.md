@@ -75,6 +75,13 @@ Maintained and published under **Creative Commons Attribution 4.0 (CC-BY-4.0)** 
 2. `best_cost_per_gb_usd` measures the lowest USD/GB among fixed-allowance bundles of at least `3GB` (preventing tiny `0.5GB` starter packs from distorting per-GB comparisons).
 3. Partner carrier lists and 5G/4G technology flags are normalized to official local MNO names (`NTT Docomo`, `KDDI au`, `SoftBank`, `AT&T`, `T-Mobile`, `Vodafone`, `Orange`, `Swisscom`, `KT`, `Singtel`, `Turkcell`, etc.).
 
+## Technical Research & Engineering Breakdowns
+
+- [We Benchmarked 4,363 Travel eSIM Plans Across 95 Countries in 2026 (Open CC-BY-4.0 Dataset + Free Remote MCP Server)](https://dev.to/saner_yan_8f4c566f7dced53/we-benchmarked-4363-travel-esim-plans-across-95-countries-in-2026-open-cc-by-40-dataset-free-21cj)
+- [Why Most "Unlimited" Travel eSIMs Break Zoom Calls & Laptop Tethering (2026)](https://dev.to/saner_yan_8f4c566f7dced53/why-most-unlimited-travel-esims-break-zoom-calls-laptop-tethering-and-how-local-breakout-works-2eop)
+- [How International Roaming eSIMs Bypass Firewalls & Cut Latency in China, Japan, and Europe (2026)](https://dev.to/saner_yan_8f4c566f7dced53/how-international-roaming-esims-bypass-firewalls-cut-latency-in-china-japan-and-europe-2026-1nek)
+- [NTT Docomo vs KDDI vs SoftBank for Travelers in Japan (2026): Shinkansen Handover & 5G Realities](https://dev.to/saner_yan_8f4c566f7dced53/ntt-docomo-vs-kddi-vs-softbank-for-travelers-in-japan-2026-shinkansen-handover-roaming-404o)
+
 ## Citation (CC-BY-4.0)
 
 ```bibtex

@@ -19,7 +19,7 @@ Maintained and published under **Creative Commons Attribution 4.0 (CC-BY-4.0)** 
 
 
 <!-- BENCHMARK_START -->
-## Key Findings (Last Verified: `2026-12-09`)
+## Key Findings (Last Verified: `2026-12-10`)
 
 - **Total Active Retail Plans Benchmarked**: `4,363` across `95` routes
 - **Global Median Best Cost per GB (Fixed Bundles >= 3GB)**: **`$1.06 USD/GB`** (85%–92% cheaper than `$10–$12/day` legacy carrier international roaming)
@@ -29,10 +29,10 @@ Maintained and published under **Creative Commons Attribution 4.0 (CC-BY-4.0)** 
 
 | Region | Destinations Tracked | Median Best Cost / GB (USD) | Avg Starting Price (USD) | Routes w/ Zero-FUP Unlimited |
 | :--- | :---: | :---: | :---: | :---: |
-| **Asia-Pacific** | 21 | **$0.83 / GB** | $7.72 | 10 |
+| **Asia-Pacific** | 21 | **$0.83 / GB** | $7.71 | 10 |
 | **Europe** | 36 | **$0.98 / GB** | $2.65 | 1 |
-| **Americas & Oceania** | 12 | **$1.39 / GB** | $5.42 | 7 |
-| **Middle East & Africa** | 9 | **$1.85 / GB** | $5.87 | 6 |
+| **Americas & Oceania** | 12 | **$1.39 / GB** | $5.38 | 7 |
+| **Middle East & Africa** | 9 | **$1.85 / GB** | $5.77 | 6 |
 | **Multi-Country Regional** | 17 | **$2.91 / GB** | $11.09 | 5 |
 
 ### Top 20 Best-Value Single-Country Travel eSIM Markets (Lowest USD/GB)
@@ -51,7 +51,7 @@ Maintained and published under **Creative Commons Attribution 4.0 (CC-BY-4.0)** 
 | 10 | [**Australia**](https://esim-home.com/product/australia/) | **$0.72/GB** | $7.38 | $10.71 | Yes | Optus (5G) |
 | 11 | [**Ukraine**](https://esim-home.com/product/ukraine/) | **$0.73/GB** | $6.46 | $9.79 | Fixed/Daily | Kyivstar, Vodafone, lifecell (4G) |
 | 12 | [**Hong Kong**](https://esim-home.com/product/hong-kong/) | **$0.83/GB** | $4.15 | — | Fixed/Daily | China Mobile HK (5G) |
-| 13 | [**Philippines**](https://esim-home.com/product/philippines/) | **$0.83/GB** | $5.88 | $10.12 | Yes | Globe, Smart (5G) |
+| 13 | [**Philippines**](https://esim-home.com/product/philippines/) | **$0.83/GB** | $5.88 | $10.12 | Yes | Smart, Globe (5G) |
 | 14 | [**Belgium**](https://esim-home.com/product/belgium/) | **$0.88/GB** | $7.68 | $11.71 | Fixed/Daily | Proximus, Orange, Base (5G) |
 | 15 | [**Austria**](https://esim-home.com/product/austria/) | **$0.89/GB** | $7.75 | $11.80 | Fixed/Daily | A1, Magenta Telekom, Drei (5G) |
 | 16 | [**Czechia**](https://esim-home.com/product/czechia/) | **$0.89/GB** | $7.78 | $11.82 | Fixed/Daily | T-Mobile, O2, Vodafone (5G) |

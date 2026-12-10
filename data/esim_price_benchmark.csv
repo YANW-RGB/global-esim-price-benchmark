@@ -4,9 +4,9 @@ rank_by_cost_per_gb,slug,destination,region,countries_covered,plan_count,startin
 3,turkey,Turkey,Europe,1,156,0.8,3.09,4.72,9.45,0.4,0.8,Yes,Yes,3.21,"Vodafone, Turk Telekom (5G)","22 ms (Istanbul)",https://esim-home.com/product/turkey/
 4,china-esim,"China Mainland",Asia-Pacific,1,201,0.8,3.68,5.22,9.89,0.44,0.67,Yes,Yes,2.82,"China Telecom (5G)","28 ms (Shanghai / Beijing)",https://esim-home.com/product/china-esim/
 5,taiwan,Taiwan,Asia-Pacific,1,78,1.01,4.33,7.27,12.79,0.47,0.73,Yes,Yes,2.31,"Chunghwa Telecom (5G)","19 ms (Taipei)",https://esim-home.com/product/taiwan/
-6,japan,Japan,Asia-Pacific,1,186,0.8,5.51,7.62,15.38,0.51,1.09,Yes,Yes,2.54,"NTT Docomo (5G)","18 ms (Tokyo)",https://esim-home.com/product/japan/
+6,japan,Japan,Asia-Pacific,1,186,0.5,5.51,7.62,15.38,0.51,1.09,Yes,Yes,2.54,"NTT Docomo (5G)","18 ms (Tokyo)",https://esim-home.com/product/japan/
 7,south-korea,"South Korea",Asia-Pacific,1,110,0.78,4.24,6.69,12.27,0.52,0.84,Yes,Yes,1.96,"SK Telecom, LG U+ (5G)","17 ms (Seoul)",https://esim-home.com/product/south-korea/
-8,hong-kong-macau-esim,"Hong Kong + Macau",Asia-Pacific,2,126,0.8,5.47,7.36,11.81,0.57,0.95,Yes,Yes,4.38,"China Telecom HK, China Telecom Macau (5G)","15 ms (HK-Macau)",https://esim-home.com/product/hong-kong-macau-esim/
+8,hong-kong-macau-esim,"Hong Kong + Macau",Asia-Pacific,2,126,0.8,5.47,7.36,11.81,0.57,0.95,Yes,Yes,4.38,"CSL, China Telecom Macau (5G)","15 ms (HK-Macau)",https://esim-home.com/product/hong-kong-macau-esim/
 9,singapore-malaysiathailand-esim-card,"Singapore + Malaysia + Thailand","Multi-Country Regional",3,118,0.65,3.73,6.94,12.39,0.62,0.79,Yes,Yes,2.41,"Singtel, StarHub, Maxis, CelcomDigi (5G)","20 ms (SE Asia)",https://esim-home.com/product/singapore-malaysiathailand-esim-card/
 10,singapore,Singapore,Asia-Pacific,1,38,1.02,3.36,6.72,,0.67,0.71,Yes,Yes,2.31,"Singtel (5G)","15 ms (Singapore)",https://esim-home.com/product/singapore/
 11,china-mainland-hk-macao,"China + HK + Macau",Asia-Pacific,3,231,0.8,5.15,9.15,16.41,0.68,1.12,Yes,Yes,4.07,"China Telecom, CSL, China Telecom Macau (5G)","22 ms (Greater Bay)",https://esim-home.com/product/china-mainland-hk-macao/
@@ -17,7 +17,7 @@ rank_by_cost_per_gb,slug,destination,region,countries_covered,plan_count,startin
 16,europe34,"Europe Local-Route (33)","Multi-Country Regional",33,92,0.8,6.26,11.15,20.44,0.73,1.22,Yes,Yes,5.36,"Orange, SFR, Bouygues Telecom, Telekom (5G)","18 ms (Low-Latency EU)",https://esim-home.com/product/europe34/
 17,ukraine,Ukraine,Europe,1,18,2.16,6.46,9.79,18.54,0.73,5.5,No,No,,"Kyivstar, Vodafone, lifecell (4G)","24 ms (Kyiv)",https://esim-home.com/product/ukraine/
 18,hong-kong,"Hong Kong",Asia-Pacific,1,18,1.69,4.15,,,0.83,1.25,Yes,No,,"China Mobile HK (5G)","14 ms (Hong Kong)",https://esim-home.com/product/hong-kong/
-19,philippines,Philippines,Asia-Pacific,1,148,1.01,5.88,10.12,20.6,0.83,1.45,Yes,Yes,4.9,"Globe, Smart (5G)","28 ms (Manila)",https://esim-home.com/product/philippines/
+19,philippines,Philippines,Asia-Pacific,1,148,1.01,5.88,10.12,20.6,0.83,1.45,Yes,Yes,4.9,"Smart, Globe (5G)","28 ms (Manila)",https://esim-home.com/product/philippines/
 20,belgium,Belgium,Europe,1,27,2.47,7.68,11.71,22.27,0.88,1.74,Yes,No,,"Proximus, Orange, Base (5G)","16 ms (Brussels)",https://esim-home.com/product/belgium/
 21,austria,Austria,Europe,1,27,2.47,7.75,11.8,22.47,0.89,1.74,Yes,No,,"A1, Magenta Telekom, Drei (5G)","17 ms (Vienna)",https://esim-home.com/product/austria/
 22,czechia,Czechia,Europe,1,27,2.47,7.78,11.82,22.49,0.89,1.74,Yes,No,,"T-Mobile, O2, Vodafone (5G)","17 ms (Prague)",https://esim-home.com/product/czechia/
@@ -50,7 +50,7 @@ rank_by_cost_per_gb,slug,destination,region,countries_covered,plan_count,startin
 49,australianew-zealand,"Australia + New Zealand","Americas & Oceania",2,91,1.96,8.26,14.25,23.58,1.07,1.74,Yes,Yes,5.82,"Optus, Spark, One NZ, 2degrees (5G)","19 ms (Trans-Tasman)",https://esim-home.com/product/australianew-zealand/
 50,cyprus,Cyprus,Europe,1,27,2.47,9.28,14.18,27.05,1.07,1.97,Yes,No,,"Cyta, Epic (5G)","23 ms (Nicosia)",https://esim-home.com/product/cyprus/
 51,latvia,Latvia,Europe,1,18,2.47,9.26,14.18,27.01,1.07,1.61,Yes,No,,"LMT, Tele2, Bite (5G)","19 ms (Riga)",https://esim-home.com/product/latvia/
-52,canada,"US & Canada","Americas & Oceania",2,166,1.06,8.74,14.56,26.75,1.13,1.84,Yes,Yes,4.84,"Rogers, Bell, Telus, AT&T (5G)","20 ms (Toronto/NYC)",https://esim-home.com/product/canada/
+52,canada,"US & Canada","Americas & Oceania",2,166,0.5,8.74,14.56,26.75,1.13,1.84,Yes,Yes,4.84,"Rogers, Bell, Telus, SaskTel (5G)","20 ms (Toronto/NYC)",https://esim-home.com/product/canada/
 53,iceland,Iceland,Europe,1,18,2.47,9.91,15.27,29.12,1.16,1.66,Yes,No,,"Siminn, Nova, Vodafone (5G)","24 ms (Reykjavík)",https://esim-home.com/product/iceland/
 54,poland,Poland,Europe,1,27,2.47,9.91,15.38,29.39,1.17,2.01,Yes,No,,"Orange, Play, Plus, T-Mobile (5G)","18 ms (Warsaw)",https://esim-home.com/product/poland/
 55,usa-canada-mexico,"USA + Canada + Mexico","Americas & Oceania",3,92,1.4,11.46,19.08,30.62,1.28,2.13,Yes,Yes,8.91,"AT&T, Rogers, Telcel (5G)","22 ms (North America)",https://esim-home.com/product/usa-canada-mexico/
@@ -64,7 +64,7 @@ rank_by_cost_per_gb,slug,destination,region,countries_covered,plan_count,startin
 63,montenegro,Montenegro,Europe,1,18,4.24,13.93,21.44,41.13,1.64,4.37,Yes,No,,"Crnogorski Telekom, One (5G)","22 ms (Kotor)",https://esim-home.com/product/montenegro/
 64,serbia,Serbia,Europe,1,18,4.4,14.52,22.31,42.85,1.7,4.41,No,No,,"Yettel, mts (4G)","21 ms (Belgrade)",https://esim-home.com/product/serbia/
 65,south-africa,"South Africa","Middle East & Africa",1,82,2.24,9.38,17.26,37.81,1.73,2.19,Yes,Yes,8.15,"Vodacom, Cell C (5G)","24 ms (Cape Town)",https://esim-home.com/product/south-africa/
-66,saudi,"Saudi Arabia","Middle East & Africa",1,82,1.39,11.71,20.95,35.07,1.75,2.34,Yes,Yes,7.71,"stc, Mobily, Zain (5G)","19 ms (Riyadh)",https://esim-home.com/product/saudi/
+66,saudi,"Saudi Arabia","Middle East & Africa",1,82,0.5,11.71,20.95,35.07,1.75,2.34,Yes,Yes,7.71,"Mobily (5G)","19 ms (Riyadh)",https://esim-home.com/product/saudi/
 67,chinahong-kong,"China + Hong Kong",Asia-Pacific,2,10,2.06,,,,1.76,11.56,Yes,No,,"China Unicom, China Mobile, CSL, 3 (5G)","24 ms (Shenzhen / HK)",https://esim-home.com/product/chinahong-kong/
 68,uae,"United Arab Emirates","Middle East & Africa",1,82,1.64,12.68,20.61,41.2,1.78,2.48,Yes,Yes,9.11,"Etisalat, du (5G)","16 ms (Dubai)",https://esim-home.com/product/uae/
 69,saudi-arabiaomankuwaitqatar,"Gulf 4 Countries","Middle East & Africa",4,21,4.93,13.34,23.27,37.08,1.85,2.28,Yes,No,,"stc, Mobily, Zain, Omantel (5G)","21 ms (GCC)",https://esim-home.com/product/saudi-arabiaomankuwaitqatar/

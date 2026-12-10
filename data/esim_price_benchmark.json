@@ -1,7 +1,7 @@
 {
   "title": "2026 Global 95-Country Travel eSIM Price & 5G Carrier Benchmark Index",
-  "version": "3.3.7",
-  "generated_at": "2026-12-09T18:54:03+00:00",
+  "version": "3.3.12",
+  "generated_at": "2026-12-10T20:40:05+00:00",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": "eSIM-Home (Hong Kong TeaLinkCoffee Technology Co., Limited, BRN: 77483312)",
@@ -25,7 +25,7 @@
       "region_label": "Asia-Pacific",
       "destinations": 21,
       "median_cost_per_gb_usd": 0.83,
-      "avg_min_price_usd": 7.72,
+      "avg_min_price_usd": 7.71,
       "unlimited_routes": 10
     },
     {
@@ -41,7 +41,7 @@
       "region_label": "Americas & Oceania",
       "destinations": 12,
       "median_cost_per_gb_usd": 1.39,
-      "avg_min_price_usd": 5.42,
+      "avg_min_price_usd": 5.38,
       "unlimited_routes": 7
     },
     {
@@ -49,7 +49,7 @@
       "region_label": "Middle East & Africa",
       "destinations": 9,
       "median_cost_per_gb_usd": 1.85,
-      "avg_min_price_usd": 5.87,
+      "avg_min_price_usd": 5.77,
       "unlimited_routes": 6
     },
     {
@@ -187,7 +187,7 @@
         "JP"
       ],
       "plan_count": 186,
-      "min_price_usd": 0.8,
+      "min_price_usd": 0.5,
       "price_5gb_usd": 5.51,
       "price_10gb_usd": 7.62,
       "price_20gb_usd": 15.38,
@@ -357,7 +357,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 4.9,
-      "top_carriers": "Globe, Smart (5G)",
+      "top_carriers": "Smart, Globe (5G)",
       "measured_ping": "28 ms (Manila)",
       "url": "https://esim-home.com/product/philippines/"
     },
@@ -649,7 +649,7 @@
         "JP"
       ],
       "plan_count": 186,
-      "min_price_usd": 0.8,
+      "min_price_usd": 0.5,
       "price_5gb_usd": 5.51,
       "price_10gb_usd": 7.62,
       "price_20gb_usd": 15.38,
@@ -705,7 +705,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 4.38,
-      "top_carriers": "China Telecom HK, China Telecom Macau (5G)",
+      "top_carriers": "CSL, China Telecom Macau (5G)",
       "measured_ping": "15 ms (HK-Macau)",
       "url": "https://esim-home.com/product/hong-kong-macau-esim/"
     },
@@ -995,7 +995,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 4.9,
-      "top_carriers": "Globe, Smart (5G)",
+      "top_carriers": "Smart, Globe (5G)",
       "measured_ping": "28 ms (Manila)",
       "url": "https://esim-home.com/product/philippines/"
     },
@@ -1758,7 +1758,7 @@
         "US"
       ],
       "plan_count": 166,
-      "min_price_usd": 1.06,
+      "min_price_usd": 0.5,
       "price_5gb_usd": 8.74,
       "price_10gb_usd": 14.56,
       "price_20gb_usd": 26.75,
@@ -1767,7 +1767,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 4.84,
-      "top_carriers": "Rogers, Bell, Telus, AT&T (5G)",
+      "top_carriers": "Rogers, Bell, Telus, SaskTel (5G)",
       "measured_ping": "20 ms (Toronto/NYC)",
       "url": "https://esim-home.com/product/canada/"
     },
@@ -2095,7 +2095,7 @@
         "SA"
       ],
       "plan_count": 82,
-      "min_price_usd": 1.39,
+      "min_price_usd": 0.5,
       "price_5gb_usd": 11.71,
       "price_10gb_usd": 20.95,
       "price_20gb_usd": 35.07,
@@ -2104,7 +2104,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 7.71,
-      "top_carriers": "stc, Mobily, Zain (5G)",
+      "top_carriers": "Mobily (5G)",
       "measured_ping": "19 ms (Riyadh)",
       "url": "https://esim-home.com/product/saudi/"
     },

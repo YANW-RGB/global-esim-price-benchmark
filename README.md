@@ -81,6 +81,7 @@ Maintained and published under **Creative Commons Attribution 4.0 (CC-BY-4.0)** 
 - [Why Most "Unlimited" Travel eSIMs Break Zoom Calls & Laptop Tethering (2026)](https://dev.to/saner_yan_8f4c566f7dced53/why-most-unlimited-travel-esims-break-zoom-calls-laptop-tethering-and-how-local-breakout-works-2eop)
 - [How International Roaming eSIMs Bypass Firewalls & Cut Latency in China, Japan, and Europe (2026)](https://dev.to/saner_yan_8f4c566f7dced53/how-international-roaming-esims-bypass-firewalls-cut-latency-in-china-japan-and-europe-2026-1nek)
 - [NTT Docomo vs KDDI vs SoftBank for Travelers in Japan (2026): Shinkansen Handover & 5G Realities](https://dev.to/saner_yan_8f4c566f7dced53/ntt-docomo-vs-kddi-vs-softbank-for-travelers-in-japan-2026-shinkansen-handover-roaming-404o)
+- [Saudi Arabia & UAE 5G Travel eSIMs in 2026: stc vs Mobily vs Zain, Dubai DXB & Haramain Rail Routing](https://dev.to/saner_yan_8f4c566f7dced53/saudi-arabia-uae-5g-travel-esims-in-2026-stc-vs-mobily-vs-zain-dubai-dxb-haramain-rail-routing-1ce5) — live carrier telemetry for [Saudi Arabia 5G eSIM](https://esim-home.com/product/saudi/) ([العربية](https://esim-home.com/ar/product/saudi/)) and [Dubai / GCC 5G Guide](https://esim-home.com/middle-east-uae-esim-guide/).
 
 ## Citation (CC-BY-4.0)
 

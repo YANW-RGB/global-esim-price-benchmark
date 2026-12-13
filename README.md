@@ -19,7 +19,7 @@ Maintained and published under **Creative Commons Attribution 4.0 (CC-BY-4.0)** 
 
 
 <!-- BENCHMARK_START -->
-## Key Findings (Last Verified: `2026-12-12`)
+## Key Findings (Last Verified: `2026-12-13`)
 
 - **Total Active Retail Plans Benchmarked**: `8,252` across `115` routes
 - **Global Median Best Cost per GB (Fixed Bundles >= 3GB)**: **`$1.01 USD/GB`** (85%–92% cheaper than `$10–$12/day` legacy carrier international roaming)

@@ -1,7 +1,7 @@
 {
   "title": "2026 Global 95-Country Travel eSIM Price & 5G Carrier Benchmark Index",
-  "version": "3.3.33",
-  "generated_at": "2026-12-13T20:13:35+00:00",
+  "version": "3.3.35",
+  "generated_at": "2026-12-14T23:02:50+00:00",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": "eSIM-Home (Hong Kong TeaLinkCoffee Technology Co., Limited, BRN: 77483312)",
@@ -58,7 +58,7 @@
       "destinations": 25,
       "median_cost_per_gb_usd": 1.74,
       "avg_min_price_usd": 11.45,
-      "unlimited_routes": 9
+      "unlimited_routes": 10
     }
   ],
   "top_20_best_value": [
@@ -81,7 +81,7 @@
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Maxis, CelcomDigi (5G)",
+      "top_carriers": "U Mobile, Digi (5G)",
       "measured_ping": "20 ms (Kuala Lumpur)",
       "url": "https://esim-home.com/product/instant-4g-5g-connectivity-across-peninsular-and-borneomalaysia-esim-home/"
     },
@@ -104,7 +104,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.31,
-      "top_carriers": "Singtel (5G)",
+      "top_carriers": "StarHub (5G)",
       "measured_ping": "15 ms (Singapore)",
       "url": "https://esim-home.com/product/singapore/"
     },
@@ -173,7 +173,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.04,
-      "top_carriers": "Vodafone, Turk Telekom (5G)",
+      "top_carriers": "Turk Telekom, Vodafone (5G)",
       "measured_ping": "22 ms (Istanbul)",
       "url": "https://esim-home.com/product/turkey/"
     },
@@ -288,7 +288,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.98,
-      "top_carriers": "AT&T, T-Mobile (5G)",
+      "top_carriers": "T-Mobile, AT&T (5G)",
       "measured_ping": "19 ms (NYC/LA)",
       "url": "https://esim-home.com/product/united-states/"
     },
@@ -311,7 +311,7 @@
       "has_5g": false,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Unitel, Mobicom (4G)",
+      "top_carriers": "Unitel (4G)",
       "measured_ping": "28 ms (Ulaanbaatar)",
       "url": "https://esim-home.com/product/mongolia/"
     },
@@ -449,7 +449,7 @@
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "A1, Yettel, Vivacom (5G)",
+      "top_carriers": "Vivacom, Yettel (5G)",
       "measured_ping": "25 ms (Sofia)",
       "url": "https://esim-home.com/product/bulgaria/"
     },
@@ -472,7 +472,7 @@
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Hrvatski Telekom, A1, Telemach (5G)",
+      "top_carriers": "Tele2, Hrvatski (5G)",
       "measured_ping": "24 ms (Zagreb)",
       "url": "https://esim-home.com/product/croatia/"
     },
@@ -544,7 +544,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 4.38,
-      "top_carriers": "CSL, China Telecom Macau (5G)",
+      "top_carriers": "3, CTM (5G)",
       "measured_ping": "15 ms (HK-Macau)",
       "url": "https://esim-home.com/product/hong-kong-macau-esim/"
     },
@@ -567,7 +567,7 @@
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Maxis, CelcomDigi (5G)",
+      "top_carriers": "U Mobile, Digi (5G)",
       "measured_ping": "20 ms (Kuala Lumpur)",
       "url": "https://esim-home.com/product/instant-4g-5g-connectivity-across-peninsular-and-borneomalaysia-esim-home/"
     },
@@ -590,7 +590,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.31,
-      "top_carriers": "Singtel (5G)",
+      "top_carriers": "StarHub (5G)",
       "measured_ping": "15 ms (Singapore)",
       "url": "https://esim-home.com/product/singapore/"
     },
@@ -615,7 +615,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.41,
-      "top_carriers": "Singtel, StarHub, Maxis, CelcomDigi (5G)",
+      "top_carriers": "StarHub, U Mobile, Digi, AIS (5G)",
       "measured_ping": "20 ms (SE Asia)",
       "url": "https://esim-home.com/product/singapore-malaysiathailand-esim-card/"
     },
@@ -651,16 +651,16 @@
       "iso2_sample": [
         "AD",
         "AT",
-        "AX",
         "BE",
         "BG",
-        "CH",
-        "CY",
-        "CZ",
-        "DE",
+        "HR",
         "DK",
+        "FO",
+        "ES",
         "EE",
-        "ES"
+        "FI",
+        "AX",
+        "FR"
       ],
       "plan_count": 5,
       "min_price_usd": 19.29,
@@ -672,7 +672,7 @@
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "A1, Magenta Telekom, Drei, Elisa (5G)",
+      "top_carriers": "Orange (5G)",
       "measured_ping": "19 ms (Paris)",
       "url": "https://esim-home.com/product/europe-orange-holiday/"
     },
@@ -718,7 +718,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.04,
-      "top_carriers": "Vodafone, Turk Telekom (5G)",
+      "top_carriers": "Turk Telekom, Vodafone (5G)",
       "measured_ping": "22 ms (Istanbul)",
       "url": "https://esim-home.com/product/turkey/"
     },
@@ -846,18 +846,18 @@
       "region_label": "Multi-Country Regional",
       "countries_covered": 42,
       "iso2_sample": [
-        "AL",
         "AT",
-        "BA",
         "BE",
         "BG",
-        "BY",
         "CH",
         "CY",
         "CZ",
         "DE",
         "DK",
-        "EE"
+        "ES",
+        "EE",
+        "FI",
+        "FR"
       ],
       "plan_count": 222,
       "min_price_usd": 1.12,
@@ -869,7 +869,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 3.5,
-      "top_carriers": "Vodafone, One, A1, Magenta Telekom (5G)",
+      "top_carriers": "A1, 3, T-Mobile, Telenet (5G)",
       "measured_ping": "22 ms (Pan-EU)",
       "url": "https://esim-home.com/product/europe42/"
     },
@@ -892,7 +892,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.98,
-      "top_carriers": "AT&T, T-Mobile (5G)",
+      "top_carriers": "T-Mobile, AT&T (5G)",
       "measured_ping": "19 ms (NYC/LA)",
       "url": "https://esim-home.com/product/united-states/"
     },
@@ -919,7 +919,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.46,
-      "top_carriers": "Singtel, StarHub, Maxis, CelcomDigi (5G)",
+      "top_carriers": "Singtel, Celcom, Digi, Maxis (5G)",
       "measured_ping": "16 ms (SEA)",
       "url": "https://esim-home.com/product/southeast-asia-5-countries/"
     },
@@ -945,7 +945,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 3.36,
-      "top_carriers": "Kcell, Beeline, Tele2, O! (5G)",
+      "top_carriers": "Beeline, Tele2, Jazz, Ucell (5G)",
       "measured_ping": "34 ms (Almaty/Lahore)",
       "url": "https://esim-home.com/product/central-asia-4-pakistan/"
     },
@@ -978,7 +978,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 3.71,
-      "top_carriers": "Singtel, StarHub, Maxis, CelcomDigi (5G)",
+      "top_carriers": "Singtel, Celcom, Digi, Maxis (5G)",
       "measured_ping": "18 ms (Multi-Asia)",
       "url": "https://esim-home.com/product/asia-11-countries/"
     },
@@ -1035,7 +1035,7 @@
       "has_5g": false,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Unitel, Mobicom (4G)",
+      "top_carriers": "Unitel (4G)",
       "measured_ping": "28 ms (Ulaanbaatar)",
       "url": "https://esim-home.com/product/mongolia/"
     },
@@ -1158,32 +1158,19 @@
       "name": "Global Orange World (Voice)",
       "region": "regional",
       "region_label": "Multi-Country Regional",
-      "countries_covered": 123,
-      "iso2_sample": [
-        "AD",
-        "AE",
-        "AL",
-        "AM",
-        "AR",
-        "AT",
-        "AU",
-        "AX",
-        "BA",
-        "BD",
-        "BE",
-        "BF"
-      ],
+      "countries_covered": 0,
+      "iso2_sample": [],
       "plan_count": 3,
       "min_price_usd": 29.05,
       "price_5gb_usd": null,
       "price_10gb_usd": null,
-      "price_20gb_usd": 29.05,
+      "price_20gb_usd": null,
       "min_cost_per_gb_usd": 0.77,
-      "avg_cost_per_gb_usd": 1.12,
-      "has_5g": true,
-      "has_unlimited": false,
-      "min_unlimited_daily_usd": null,
-      "top_carriers": "Etisalat, du, Vodafone, One (5G)",
+      "avg_cost_per_gb_usd": 0.96,
+      "has_5g": false,
+      "has_unlimited": true,
+      "min_unlimited_daily_usd": 0.97,
+      "top_carriers": " (4G)",
       "measured_ping": "30 ms (Global)",
       "url": "https://esim-home.com/product/global-orange-world/"
     },
@@ -1275,7 +1262,7 @@
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "A1, Yettel, Vivacom (5G)",
+      "top_carriers": "Vivacom, Yettel (5G)",
       "measured_ping": "25 ms (Sofia)",
       "url": "https://esim-home.com/product/bulgaria/"
     },
@@ -1298,7 +1285,7 @@
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Hrvatski Telekom, A1, Telemach (5G)",
+      "top_carriers": "Tele2, Hrvatski (5G)",
       "measured_ping": "24 ms (Zagreb)",
       "url": "https://esim-home.com/product/croatia/"
     },
@@ -1884,7 +1871,7 @@
       "has_5g": false,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 4.15,
-      "top_carriers": "MTS, MegaFon (4G)",
+      "top_carriers": "Tele2, Beeline (4G)",
       "measured_ping": "28 ms (Moscow)",
       "url": "https://esim-home.com/product/russian-federation/"
     },
@@ -2092,7 +2079,7 @@
       "has_5g": false,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Vodafone, One (4G)",
+      "top_carriers": "Vodafone (4G)",
       "measured_ping": "28 ms (Tirana)",
       "url": "https://esim-home.com/product/albania/"
     },
@@ -2325,7 +2312,7 @@
       "has_5g": false,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "A1, MTS (4G)",
+      "top_carriers": "A1 Belarus (4G)",
       "measured_ping": "32 ms (Minsk)",
       "url": "https://esim-home.com/product/belarus/"
     },
@@ -2407,7 +2394,7 @@
       "has_5g": false,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Claro, Altice (4G)",
+      "top_carriers": "Claro (4G)",
       "measured_ping": "34 ms (Santo Domingo)",
       "url": "https://esim-home.com/product/dominican-republic/"
     },
@@ -2510,7 +2497,7 @@
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "China Unicom, China Mobile, SoftBank, KDDI (5G)",
+      "top_carriers": "China Mobile, KDDI, SoftBank, SK Telecom (5G)",
       "measured_ping": "20 ms (Pan-Asia)",
       "url": "https://esim-home.com/product/asia-12-countries-annual/"
     },
@@ -2568,11 +2555,11 @@
       "region_label": "Middle East & Africa",
       "countries_covered": 8,
       "iso2_sample": [
-        "OM",
-        "EG",
         "SA",
         "AE",
         "QA",
+        "OM",
+        "EG",
         "TR",
         "IL",
         "MA"
@@ -2587,7 +2574,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 7.06,
-      "top_carriers": "Omantel, Ooredoo, Vodafone, Orange (5G)",
+      "top_carriers": "Mobily, Etisalat, du, Vodafone (5G)",
       "measured_ping": "26 ms (MENA)",
       "url": "https://esim-home.com/product/middle-east-north-africa-8/"
     },
@@ -2638,10 +2625,10 @@
       "price_20gb_usd": 40.18,
       "min_cost_per_gb_usd": 1.85,
       "avg_cost_per_gb_usd": 2.46,
-      "has_5g": true,
+      "has_5g": false,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 7.42,
-      "top_carriers": "Vivo, Claro, Movistar, Personal (5G)",
+      "top_carriers": "Vivo, TIM, Claro, Movistar (4G)",
       "measured_ping": "35 ms (LATAM)",
       "url": "https://esim-home.com/product/south-america-6-french-guiana/"
     },
@@ -2675,14 +2662,14 @@
       "region_label": "Americas & Oceania",
       "countries_covered": 8,
       "iso2_sample": [
-        "BR",
         "AR",
-        "CL",
-        "PE",
         "PY",
-        "UY",
+        "BR",
         "EC",
-        "CO"
+        "CO",
+        "PE",
+        "UY",
+        "CL"
       ],
       "plan_count": 210,
       "min_price_usd": 2.24,
@@ -2694,7 +2681,7 @@
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Vivo, Claro, Movistar, Personal (5G)",
+      "top_carriers": "Claro, Movistar, Vivo (5G)",
       "measured_ping": "29 ms (8-Nation SA)",
       "url": "https://esim-home.com/product/brazil-argentina-chile-peru-paraguay-uruguay-ecuador-colombia/"
     },
@@ -2824,14 +2811,14 @@
       "countries_covered": 72,
       "iso2_sample": [
         "AR",
-        "AT",
         "AU",
+        "AT",
         "BD",
         "BE",
-        "BG",
         "BR",
+        "BG",
+        "KH",
         "CA",
-        "CH",
         "CN",
         "CO",
         "CR"
@@ -2846,7 +2833,7 @@
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Claro, Movistar, Personal, A1 (5G)",
+      "top_carriers": "Movistar, Optus, T-Mobile, 3 (5G)",
       "measured_ping": "28 ms (Global)",
       "url": "https://esim-home.com/product/global-72-countries/"
     },
@@ -2892,7 +2879,7 @@
       "has_5g": false,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Tigo, Mas Movil (4G)",
+      "top_carriers": "+Movil (C&W) (4G)",
       "measured_ping": "32 ms (Panama City)",
       "url": "https://esim-home.com/product/panama/"
     },
@@ -3026,7 +3013,7 @@
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Dhiraagu, Ooredoo (5G)",
+      "top_carriers": "Dhiraagu (5G)",
       "measured_ping": "26 ms (Male)",
       "url": "https://esim-home.com/product/maldives-dhiraagu-voice/"
     },
@@ -3360,7 +3347,7 @@
       "has_5g": false,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "BH Telecom, HT Eronet (4G)",
+      "top_carriers": "HT Eronet, BH Telecom, Mtel (4G)",
       "measured_ping": "30 ms (Sarajevo)",
       "url": "https://esim-home.com/product/bosnia-and-herzegovina/"
     },
@@ -3468,7 +3455,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 1.26,
-      "top_carriers": "SK Telecom, KT, LG U+ (5G)",
+      "top_carriers": "SK Telecom (5G)",
       "measured_ping": "12 ms (Seoul)",
       "url": "https://esim-home.com/product/south-korea-skt-voice/"
     }

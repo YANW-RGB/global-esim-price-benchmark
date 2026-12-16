@@ -71,7 +71,7 @@ rank_by_cost_per_gb,slug,destination,region,countries_covered,plan_count,startin
 70,egypt,Egypt,"Middle East & Africa",1,82,1.25,7.8,15.6,28.98,1.34,1.72,No,Yes,5.88,"Vodafone, Orange (4G)","29 ms (Cairo)",https://esim-home.com/product/egypt/
 71,gibraltar,Gibraltar,Europe,1,9,2.47,9.91,17.33,32.21,1.49,1.73,Yes,No,,"Gibtelecom (5G)","21 ms (Gibraltar)",https://esim-home.com/product/gibraltar/
 72,brazil,Brazil,"Americas & Oceania",1,74,1.6,11.48,18.06,34.51,1.5,2.14,Yes,Yes,8.46,"Vivo (5G)","25 ms (São Paulo)",https://esim-home.com/product/brazil/
-73,macau,Macau,Asia-Pacific,1,10,1.96,,,,1.5,2.55,Yes,No,,"CTM, 3 (5G)","16 ms (Macau)",https://esim-home.com/product/macau/
+73,macau,Macau,Asia-Pacific,1,10,1.96,,,,1.5,2.55,Yes,No,,"CTM (5G)","16 ms (Macau)",https://esim-home.com/product/macau/
 74,belarus,Belarus,Europe,1,9,3.93,12.85,19.75,37.86,1.51,2.06,No,No,,"A1 Belarus (4G)","32 ms (Minsk)",https://esim-home.com/product/belarus/
 75,usausahawaiipuerto-ricous-virgin-islands,"USA + HI + PR + USVI","Americas & Oceania",3,4,9.38,9.38,17.64,32.24,1.51,1.69,Yes,No,,"AT&T, T-Mobile, Liberty (5G)","21 ms (US/PR)",https://esim-home.com/product/usausahawaiipuerto-ricous-virgin-islands/
 76,european-31-countries,"Europe 31 Countries","Multi-Country Regional",31,9,2.6,10.44,18.25,33.88,1.56,1.83,Yes,No,,"Orange, SFR, Bouygues Telecom, Telekom (5G)","21 ms (EU + Nordics)",https://esim-home.com/product/european-31-countries/

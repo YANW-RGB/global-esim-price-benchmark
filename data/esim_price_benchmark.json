@@ -1,7 +1,7 @@
 {
   "title": "2026 Global 95-Country Travel eSIM Price & 5G Carrier Benchmark Index",
-  "version": "3.3.45",
-  "generated_at": "2026-12-16T16:28:06+00:00",
+  "version": "3.3.53",
+  "generated_at": "2026-12-17T11:56:09+00:00",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": "eSIM-Home (Hong Kong TeaLinkCoffee Technology Co., Limited, BRN: 77483312)",
@@ -10,9 +10,9 @@
   "plans_api": "https://esim-home.com/api/plans",
   "currency": "USD",
   "methodology": "Live retail prepaid eSIM tariffs aggregated across all active plans on esim-home.com (no hidden activation fees; 14-day unused refund; unrestricted laptop hotspot). min_cost_per_gb_usd reflects the lowest USD/GB among fixed-GB packages >= 3GB.",
-  "total_destinations": 115,
-  "total_plans": 8252,
-  "global_median_cost_per_gb_usd": 1.01,
+  "total_destinations": 104,
+  "total_plans": 7868,
+  "global_median_cost_per_gb_usd": 1,
   "cheapest_single_country": {
     "name": "Malaysia",
     "min_cost_per_gb_usd": 0.02,
@@ -23,9 +23,9 @@
     {
       "region": "asia",
       "region_label": "Asia-Pacific",
-      "destinations": 24,
-      "median_cost_per_gb_usd": 0.83,
-      "avg_min_price_usd": 9.84,
+      "destinations": 19,
+      "median_cost_per_gb_usd": 0.51,
+      "avg_min_price_usd": 7.67,
       "unlimited_routes": 12
     },
     {
@@ -39,26 +39,26 @@
     {
       "region": "americas",
       "region_label": "Americas & Oceania",
-      "destinations": 15,
+      "destinations": 14,
       "median_cost_per_gb_usd": 1.51,
-      "avg_min_price_usd": 3.5,
-      "unlimited_routes": 9
+      "avg_min_price_usd": 3.49,
+      "unlimited_routes": 8
     },
     {
       "region": "mea",
       "region_label": "Middle East & Africa",
-      "destinations": 10,
-      "median_cost_per_gb_usd": 1.83,
-      "avg_min_price_usd": 5.34,
-      "unlimited_routes": 7
+      "destinations": 8,
+      "median_cost_per_gb_usd": 1.79,
+      "avg_min_price_usd": 3.56,
+      "unlimited_routes": 6
     },
     {
       "region": "regional",
       "region_label": "Multi-Country Regional",
-      "destinations": 25,
-      "median_cost_per_gb_usd": 1.74,
-      "avg_min_price_usd": 11.45,
-      "unlimited_routes": 10
+      "destinations": 22,
+      "median_cost_per_gb_usd": 1.65,
+      "avg_min_price_usd": 10.18,
+      "unlimited_routes": 9
     }
   ],
   "top_20_best_value": [
@@ -117,13 +117,13 @@
       "iso2_sample": [
         "TH"
       ],
-      "plan_count": 198,
+      "plan_count": 194,
       "min_price_usd": 0.6,
       "price_5gb_usd": 3.01,
       "price_10gb_usd": 4.73,
       "price_20gb_usd": 9.01,
       "min_cost_per_gb_usd": 0.02,
-      "avg_cost_per_gb_usd": 0.53,
+      "avg_cost_per_gb_usd": 0.45,
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
@@ -186,13 +186,13 @@
       "iso2_sample": [
         "JP"
       ],
-      "plan_count": 279,
+      "plan_count": 274,
       "min_price_usd": 0.5,
       "price_5gb_usd": 3.4,
       "price_10gb_usd": 5.54,
       "price_20gb_usd": 10.49,
       "min_cost_per_gb_usd": 0.43,
-      "avg_cost_per_gb_usd": 0.91,
+      "avg_cost_per_gb_usd": 0.9,
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 1.87,
@@ -209,7 +209,7 @@
       "iso2_sample": [
         "CN"
       ],
-      "plan_count": 498,
+      "plan_count": 456,
       "min_price_usd": 0.78,
       "price_5gb_usd": 3.32,
       "price_10gb_usd": 5.02,
@@ -232,13 +232,13 @@
       "iso2_sample": [
         "TW"
       ],
-      "plan_count": 160,
+      "plan_count": 159,
       "min_price_usd": 1.01,
       "price_5gb_usd": 4.33,
       "price_10gb_usd": 7.25,
       "price_20gb_usd": 12.79,
-      "min_cost_per_gb_usd": 0.47,
-      "avg_cost_per_gb_usd": 0.99,
+      "min_cost_per_gb_usd": 0.49,
+      "avg_cost_per_gb_usd": 1,
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.31,
@@ -360,29 +360,6 @@
       "top_carriers": "Kyivstar, Vodafone, lifecell (4G)",
       "measured_ping": "24 ms (Kyiv)",
       "url": "https://esim-home.com/product/ukraine/"
-    },
-    {
-      "slug": "hong-kong",
-      "name": "Hong Kong",
-      "region": "asia",
-      "region_label": "Asia-Pacific",
-      "countries_covered": 1,
-      "iso2_sample": [
-        "HK"
-      ],
-      "plan_count": 18,
-      "min_price_usd": 1.69,
-      "price_5gb_usd": 4.15,
-      "price_10gb_usd": null,
-      "price_20gb_usd": null,
-      "min_cost_per_gb_usd": 0.83,
-      "avg_cost_per_gb_usd": 1.25,
-      "has_5g": true,
-      "has_unlimited": false,
-      "min_unlimited_daily_usd": null,
-      "top_carriers": "China Mobile HK (5G)",
-      "measured_ping": "14 ms (Hong Kong)",
-      "url": "https://esim-home.com/product/hong-kong/"
     },
     {
       "slug": "philippines",
@@ -521,6 +498,29 @@
       "top_carriers": "T-Mobile, O2, Vodafone (5G)",
       "measured_ping": "17 ms (Prague)",
       "url": "https://esim-home.com/product/czechia/"
+    },
+    {
+      "slug": "germany",
+      "name": "Germany",
+      "region": "europe",
+      "region_label": "Europe",
+      "countries_covered": 1,
+      "iso2_sample": [
+        "DE"
+      ],
+      "plan_count": 27,
+      "min_price_usd": 2.47,
+      "price_5gb_usd": 7.75,
+      "price_10gb_usd": 11.8,
+      "price_20gb_usd": 22.47,
+      "min_cost_per_gb_usd": 0.89,
+      "avg_cost_per_gb_usd": 1.74,
+      "has_5g": true,
+      "has_unlimited": false,
+      "min_unlimited_daily_usd": null,
+      "top_carriers": "Vodafone, O2 (5G)",
+      "measured_ping": "16 ms (Frankfurt)",
+      "url": "https://esim-home.com/product/germany/"
     }
   ],
   "destinations": [
@@ -534,7 +534,7 @@
         "HK",
         "MO"
       ],
-      "plan_count": 318,
+      "plan_count": 306,
       "min_price_usd": 0.6,
       "price_5gb_usd": 2.48,
       "price_10gb_usd": 4.35,
@@ -628,13 +628,13 @@
       "iso2_sample": [
         "TH"
       ],
-      "plan_count": 198,
+      "plan_count": 194,
       "min_price_usd": 0.6,
       "price_5gb_usd": 3.01,
       "price_10gb_usd": 4.73,
       "price_20gb_usd": 9.01,
       "min_cost_per_gb_usd": 0.02,
-      "avg_cost_per_gb_usd": 0.53,
+      "avg_cost_per_gb_usd": 0.45,
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
@@ -731,13 +731,13 @@
       "iso2_sample": [
         "JP"
       ],
-      "plan_count": 279,
+      "plan_count": 274,
       "min_price_usd": 0.5,
       "price_5gb_usd": 3.4,
       "price_10gb_usd": 5.54,
       "price_20gb_usd": 10.49,
       "min_cost_per_gb_usd": 0.43,
-      "avg_cost_per_gb_usd": 0.91,
+      "avg_cost_per_gb_usd": 0.9,
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 1.87,
@@ -754,7 +754,7 @@
       "iso2_sample": [
         "CN"
       ],
-      "plan_count": 498,
+      "plan_count": 456,
       "min_price_usd": 0.78,
       "price_5gb_usd": 3.32,
       "price_10gb_usd": 5.02,
@@ -802,13 +802,13 @@
       "iso2_sample": [
         "TW"
       ],
-      "plan_count": 160,
+      "plan_count": 159,
       "min_price_usd": 1.01,
       "price_5gb_usd": 4.33,
       "price_10gb_usd": 7.25,
       "price_20gb_usd": 12.79,
-      "min_cost_per_gb_usd": 0.47,
-      "avg_cost_per_gb_usd": 0.99,
+      "min_cost_per_gb_usd": 0.49,
+      "avg_cost_per_gb_usd": 1,
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.31,
@@ -1173,29 +1173,6 @@
       "top_carriers": " (4G)",
       "measured_ping": "30 ms (Global)",
       "url": "https://esim-home.com/product/global-orange-world/"
-    },
-    {
-      "slug": "hong-kong",
-      "name": "Hong Kong",
-      "region": "asia",
-      "region_label": "Asia-Pacific",
-      "countries_covered": 1,
-      "iso2_sample": [
-        "HK"
-      ],
-      "plan_count": 18,
-      "min_price_usd": 1.69,
-      "price_5gb_usd": 4.15,
-      "price_10gb_usd": null,
-      "price_20gb_usd": null,
-      "min_cost_per_gb_usd": 0.83,
-      "avg_cost_per_gb_usd": 1.25,
-      "has_5g": true,
-      "has_unlimited": false,
-      "min_unlimited_daily_usd": null,
-      "top_carriers": "China Mobile HK (5G)",
-      "measured_ping": "14 ms (Hong Kong)",
-      "url": "https://esim-home.com/product/hong-kong/"
     },
     {
       "slug": "philippines",
@@ -1574,17 +1551,17 @@
       "iso2_sample": [
         "ES"
       ],
-      "plan_count": 54,
-      "min_price_usd": 2.47,
+      "plan_count": 28,
+      "min_price_usd": 2.56,
       "price_5gb_usd": 8.16,
       "price_10gb_usd": 12.48,
       "price_20gb_usd": 23.79,
       "min_cost_per_gb_usd": 0.94,
-      "avg_cost_per_gb_usd": 1.73,
+      "avg_cost_per_gb_usd": 1.69,
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "top_carriers": "Movistar, Orange, Vodafone (5G)",
+      "top_carriers": "Orange, Movistar, Vodafone, Yoigo (5G)",
       "measured_ping": "18 ms (Madrid)",
       "url": "https://esim-home.com/product/spain/"
     },
@@ -1610,40 +1587,6 @@
       "top_carriers": "Epic, GO (5G)",
       "measured_ping": "22 ms (Valletta)",
       "url": "https://esim-home.com/product/malta/"
-    },
-    {
-      "slug": "europeus%ef%bc%8841%ef%bc%89",
-      "name": "Europe + USA (41 Countries)",
-      "region": "regional",
-      "region_label": "Multi-Country Regional",
-      "countries_covered": 41,
-      "iso2_sample": [
-        "US",
-        "FR",
-        "DE",
-        "IT",
-        "ES",
-        "GB",
-        "CH",
-        "TR",
-        "GI",
-        "ME",
-        "RS",
-        "UA"
-      ],
-      "plan_count": 82,
-      "min_price_usd": 1.16,
-      "price_5gb_usd": 7.27,
-      "price_10gb_usd": 12.42,
-      "price_20gb_usd": 23.15,
-      "min_cost_per_gb_usd": 0.96,
-      "avg_cost_per_gb_usd": 1.44,
-      "has_5g": true,
-      "has_unlimited": true,
-      "min_unlimited_daily_usd": 3.78,
-      "top_carriers": "AT&T, T-Mobile, Orange, SFR (5G)",
-      "measured_ping": "20 ms (Transatlantic)",
-      "url": "https://esim-home.com/product/europeus%ef%bc%8841%ef%bc%89/"
     },
     {
       "slug": "new-zealand",
@@ -1861,13 +1804,13 @@
       "iso2_sample": [
         "RU"
       ],
-      "plan_count": 166,
+      "plan_count": 164,
       "min_price_usd": 0.99,
       "price_5gb_usd": 5.82,
       "price_10gb_usd": 11.64,
       "price_20gb_usd": 21.6,
       "min_cost_per_gb_usd": 1,
-      "avg_cost_per_gb_usd": 1.66,
+      "avg_cost_per_gb_usd": 1.63,
       "has_5g": false,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 4.15,
@@ -2271,29 +2214,6 @@
       "url": "https://esim-home.com/product/brazil/"
     },
     {
-      "slug": "macau",
-      "name": "Macau",
-      "region": "asia",
-      "region_label": "Asia-Pacific",
-      "countries_covered": 1,
-      "iso2_sample": [
-        "MO"
-      ],
-      "plan_count": 10,
-      "min_price_usd": 1.96,
-      "price_5gb_usd": null,
-      "price_10gb_usd": null,
-      "price_20gb_usd": null,
-      "min_cost_per_gb_usd": 1.5,
-      "avg_cost_per_gb_usd": 2.55,
-      "has_5g": true,
-      "has_unlimited": false,
-      "min_unlimited_daily_usd": null,
-      "top_carriers": "CTM (5G)",
-      "measured_ping": "16 ms (Macau)",
-      "url": "https://esim-home.com/product/macau/"
-    },
-    {
       "slug": "belarus",
       "name": "Belarus",
       "region": "europe",
@@ -2502,30 +2422,6 @@
       "url": "https://esim-home.com/product/asia-12-countries-annual/"
     },
     {
-      "slug": "chinahong-kong",
-      "name": "China + Hong Kong",
-      "region": "asia",
-      "region_label": "Asia-Pacific",
-      "countries_covered": 2,
-      "iso2_sample": [
-        "CN",
-        "HK"
-      ],
-      "plan_count": 10,
-      "min_price_usd": 2.06,
-      "price_5gb_usd": null,
-      "price_10gb_usd": null,
-      "price_20gb_usd": null,
-      "min_cost_per_gb_usd": 1.76,
-      "avg_cost_per_gb_usd": 11.56,
-      "has_5g": true,
-      "has_unlimited": false,
-      "min_unlimited_daily_usd": null,
-      "top_carriers": "China Unicom, China Mobile, CSL, 3 (5G)",
-      "measured_ping": "24 ms (Shenzhen / HK)",
-      "url": "https://esim-home.com/product/chinahong-kong/"
-    },
-    {
       "slug": "uae",
       "name": "United Arab Emirates",
       "region": "mea",
@@ -2720,33 +2616,6 @@
       "url": "https://esim-home.com/product/european-41-countries/"
     },
     {
-      "slug": "bahrain-saudiarab-uae-qatar-kuwait",
-      "name": "GCC 5 Countries",
-      "region": "mea",
-      "region_label": "Middle East & Africa",
-      "countries_covered": 5,
-      "iso2_sample": [
-        "BH",
-        "SA",
-        "AE",
-        "QA",
-        "KW"
-      ],
-      "plan_count": 74,
-      "min_price_usd": 2.31,
-      "price_5gb_usd": 15.39,
-      "price_10gb_usd": 25.72,
-      "price_20gb_usd": 52.29,
-      "min_cost_per_gb_usd": 2.17,
-      "avg_cost_per_gb_usd": 2.95,
-      "has_5g": true,
-      "has_unlimited": true,
-      "min_unlimited_daily_usd": 8.64,
-      "top_carriers": "Zain, Mobily, Etisalat, Vodafone (5G)",
-      "measured_ping": "20 ms (GCC 5)",
-      "url": "https://esim-home.com/product/bahrain-saudiarab-uae-qatar-kuwait/"
-    },
-    {
       "slug": "european-22-countries",
       "name": "Europe 22 Countries",
       "region": "regional",
@@ -2884,117 +2753,6 @@
       "url": "https://esim-home.com/product/panama/"
     },
     {
-      "slug": "asia-31-countries-regions",
-      "name": "Asia-Pacific 31 Regions",
-      "region": "regional",
-      "region_label": "Multi-Country Regional",
-      "countries_covered": 31,
-      "iso2_sample": [
-        "AU",
-        "BD",
-        "BH",
-        "BN",
-        "CN",
-        "GE",
-        "GU",
-        "HK",
-        "ID",
-        "IL",
-        "IN",
-        "JO"
-      ],
-      "plan_count": 1,
-      "min_price_usd": 17.45,
-      "price_5gb_usd": null,
-      "price_10gb_usd": null,
-      "price_20gb_usd": null,
-      "min_cost_per_gb_usd": 2.91,
-      "avg_cost_per_gb_usd": 2.91,
-      "has_5g": true,
-      "has_unlimited": false,
-      "min_unlimited_daily_usd": null,
-      "top_carriers": "Telstra, Optus, Grameenphone, Robi (5G)",
-      "measured_ping": "25 ms (APAC)",
-      "url": "https://esim-home.com/product/asia-31-countries-regions/"
-    },
-    {
-      "slug": "china%ef%bc%88hong-kongmacautaiwan%ef%bc%89",
-      "name": "Greater China (4-Region)",
-      "region": "asia",
-      "region_label": "Asia-Pacific",
-      "countries_covered": 4,
-      "iso2_sample": [
-        "CN",
-        "HK",
-        "MO",
-        "TW"
-      ],
-      "plan_count": 18,
-      "min_price_usd": 2.72,
-      "price_5gb_usd": null,
-      "price_10gb_usd": null,
-      "price_20gb_usd": null,
-      "min_cost_per_gb_usd": 3.45,
-      "avg_cost_per_gb_usd": 17.45,
-      "has_5g": true,
-      "has_unlimited": false,
-      "min_unlimited_daily_usd": null,
-      "top_carriers": "China Unicom, China Mobile, CSL, 3 (5G)",
-      "measured_ping": "24 ms (Regional)",
-      "url": "https://esim-home.com/product/china%ef%bc%88hong-kongmacautaiwan%ef%bc%89/"
-    },
-    {
-      "slug": "south-america-6-countries",
-      "name": "South America (6 Countries)",
-      "region": "americas",
-      "region_label": "Americas & Oceania",
-      "countries_covered": 6,
-      "iso2_sample": [
-        "BR",
-        "AR",
-        "CL",
-        "PE",
-        "UY",
-        "CO"
-      ],
-      "plan_count": 74,
-      "min_price_usd": 3.67,
-      "price_5gb_usd": 20.85,
-      "price_10gb_usd": 36.19,
-      "price_20gb_usd": 85.15,
-      "min_cost_per_gb_usd": 3.54,
-      "avg_cost_per_gb_usd": 4.64,
-      "has_5g": true,
-      "has_unlimited": true,
-      "min_unlimited_daily_usd": 8.35,
-      "top_carriers": "Vivo, Claro, Movistar, Personal (5G)",
-      "measured_ping": "29 ms (LATAM)",
-      "url": "https://esim-home.com/product/south-america-6-countries/"
-    },
-    {
-      "slug": "israel",
-      "name": "Israel",
-      "region": "mea",
-      "region_label": "Middle East & Africa",
-      "countries_covered": 1,
-      "iso2_sample": [
-        "IL"
-      ],
-      "plan_count": 3,
-      "min_price_usd": 22.65,
-      "price_5gb_usd": 27.79,
-      "price_10gb_usd": 37.05,
-      "price_20gb_usd": null,
-      "min_cost_per_gb_usd": 3.71,
-      "avg_cost_per_gb_usd": 5.6,
-      "has_5g": true,
-      "has_unlimited": false,
-      "min_unlimited_daily_usd": null,
-      "top_carriers": "Partner, Pelephone, Cellcom (5G)",
-      "measured_ping": "21 ms (Tel Aviv)",
-      "url": "https://esim-home.com/product/israel/"
-    },
-    {
       "slug": "maldives-dhiraagu-voice",
       "name": "Maldives (Dhiraagu Voice)",
       "region": "asia",
@@ -3074,29 +2832,6 @@
       "top_carriers": "Etisalat, du, stc, Mobily (5G)",
       "measured_ping": "18 ms (Dubai/Riyadh)",
       "url": "https://esim-home.com/product/uaesaudi-arabia/"
-    },
-    {
-      "slug": "maldives",
-      "name": "Maldives",
-      "region": "asia",
-      "region_label": "Asia-Pacific",
-      "countries_covered": 1,
-      "iso2_sample": [
-        "MV"
-      ],
-      "plan_count": 1,
-      "min_price_usd": 81.96,
-      "price_5gb_usd": null,
-      "price_10gb_usd": null,
-      "price_20gb_usd": 81.96,
-      "min_cost_per_gb_usd": 4.1,
-      "avg_cost_per_gb_usd": 4.1,
-      "has_5g": true,
-      "has_unlimited": false,
-      "min_unlimited_daily_usd": null,
-      "top_carriers": "Dhiraagu, Ooredoo (5G)",
-      "measured_ping": "34 ms (Malé)",
-      "url": "https://esim-home.com/product/maldives/"
     },
     {
       "slug": "european-32-countries%ef%bc%88including-switzerland%ef%bc%89",
@@ -3267,40 +3002,6 @@
       "top_carriers": "Etisalat, du, Roshan, Vodafone (5G)",
       "measured_ping": "28 ms (Global)",
       "url": "https://esim-home.com/product/global/"
-    },
-    {
-      "slug": "global-146-countries-regions",
-      "name": "Global 140 Countries Flagship",
-      "region": "regional",
-      "region_label": "Multi-Country Regional",
-      "countries_covered": 140,
-      "iso2_sample": [
-        "AE",
-        "AF",
-        "AL",
-        "AM",
-        "AR",
-        "AT",
-        "AU",
-        "AX",
-        "AZ",
-        "BA",
-        "BD",
-        "BE"
-      ],
-      "plan_count": 1,
-      "min_price_usd": 43.58,
-      "price_5gb_usd": null,
-      "price_10gb_usd": null,
-      "price_20gb_usd": null,
-      "min_cost_per_gb_usd": 7.26,
-      "avg_cost_per_gb_usd": 7.26,
-      "has_5g": true,
-      "has_unlimited": false,
-      "min_unlimited_daily_usd": null,
-      "top_carriers": "Etisalat, du, Roshan, Vodafone (5G)",
-      "measured_ping": "27 ms (Flagship)",
-      "url": "https://esim-home.com/product/global-146-countries-regions/"
     },
     {
       "slug": "usausahawaiipuerto-ricous-virgin-islandsguam",

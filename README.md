@@ -19,7 +19,7 @@ Maintained and published under **Creative Commons Attribution 4.0 (CC-BY-4.0)** 
 
 
 <!-- BENCHMARK_START -->
-## Key Findings (Last Verified: `2026-12-25`)
+## Key Findings (Last Verified: `2026-12-26`)
 
 - **Total Active Retail Plans Benchmarked**: `8,188` across `105` routes
 - **Global Median Best Cost per GB (Fixed Bundles >= 3GB)**: **`$1.00 USD/GB`** (85%–92% cheaper than `$10–$12/day` legacy carrier international roaming)
@@ -29,36 +29,36 @@ Maintained and published under **Creative Commons Attribution 4.0 (CC-BY-4.0)** 
 
 | Region | Destinations Tracked | Median Best Cost / GB (USD) | Avg Starting Price (USD) | Routes w/ Zero-FUP Unlimited |
 | :--- | :---: | :---: | :---: | :---: |
-| **Asia-Pacific** | 19 | **$0.52 / GB** | $8.75 | 12 |
-| **Europe** | 41 | **$0.98 / GB** | $3.38 | 2 |
-| **Americas & Oceania** | 14 | **$1.71 / GB** | $4.75 | 8 |
+| **Asia-Pacific** | 19 | **$0.49 / GB** | $8.27 | 12 |
+| **Europe** | 41 | **$0.98 / GB** | $3.36 | 2 |
+| **Americas & Oceania** | 14 | **$1.71 / GB** | $4.72 | 8 |
 | **Middle East & Africa** | 8 | **$1.79 / GB** | $4.13 | 6 |
-| **Multi-Country Regional** | 23 | **$1.56 / GB** | $11.67 | 10 |
+| **Multi-Country Regional** | 23 | **$1.42 / GB** | $11.20 | 10 |
 
 ### Top 20 Best-Value Single-Country Travel eSIM Markets (Lowest USD/GB)
 
 | Rank | Country | Best Cost / GB | 5GB Tier | 10GB Tier | Zero-FUP Unlimited | Local Tier-1 Carriers |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | [**Malaysia**](https://esim-home.com/product/instant-4g-5g-connectivity-across-peninsular-and-borneomalaysia-esim-home/) | **$0.03/GB** | $3.24 | $4.73 | Fixed/Daily | U Mobile, Digi (5G) |
-| 2 | [**Singapore**](https://esim-home.com/product/singapore/) | **$0.03/GB** | $3.24 | $4.73 | Yes | StarHub (5G) |
-| 3 | [**Thailand**](https://esim-home.com/product/thailand/) | **$0.03/GB** | $3.24 | $4.73 | Fixed/Daily | AIS, TrueMove H (5G) |
-| 4 | [**Turkey**](https://esim-home.com/product/turkey/) | **$0.35/GB** | $2.82 | $4.39 | Yes | Turk Telekom, Vodafone (5G) |
-| 5 | [**South Korea**](https://esim-home.com/product/south-korea/) | **$0.40/GB** | $2.99 | $4.55 | Yes | SK Telecom, LG U+ (5G) |
-| 6 | [**Japan**](https://esim-home.com/product/japan/) | **$0.43/GB** | $3.32 | $5.54 | Yes | KDDI, SoftBank (5G) |
-| 7 | [**China Mainland**](https://esim-home.com/product/china-esim/) | **$0.45/GB** | $3.41 | $5.02 | Yes | China Mobile (5G) |
+| 1 | [**Malaysia**](https://esim-home.com/product/instant-4g-5g-connectivity-across-peninsular-and-borneomalaysia-esim-home/) | **$0.03/GB** | $3.24 | $4.40 | Fixed/Daily | U Mobile, Digi (5G) |
+| 2 | [**Singapore**](https://esim-home.com/product/singapore/) | **$0.03/GB** | $3.24 | $4.40 | Yes | StarHub (5G) |
+| 3 | [**Thailand**](https://esim-home.com/product/thailand/) | **$0.03/GB** | $3.24 | $4.40 | Fixed/Daily | AIS, TrueMove H (5G) |
+| 4 | [**Turkey**](https://esim-home.com/product/turkey/) | **$0.35/GB** | $2.49 | $4.15 | Yes | Turk Telekom, Vodafone (5G) |
+| 5 | [**South Korea**](https://esim-home.com/product/south-korea/) | **$0.39/GB** | $2.82 | $4.15 | Yes | SK Telecom, LG U+ (5G) |
+| 6 | [**China Mainland**](https://esim-home.com/product/china-esim/) | **$0.42/GB** | $3.41 | $4.69 | Yes | China Mobile (5G) |
+| 7 | [**Japan**](https://esim-home.com/product/japan/) | **$0.43/GB** | $3.32 | $5.14 | Yes | KDDI, SoftBank (5G) |
 | 8 | [**Laos**](https://esim-home.com/product/laos/) | **$0.48/GB** | — | $7.51 | Fixed/Daily | Unitel, Lao Telecom (4G) |
-| 9 | [**Indonesia (Bali)**](https://esim-home.com/product/indonesia/) | **$0.55/GB** | $4.27 | $6.53 | Yes | Hutchison 3, Indosat Ooredoo (5G) |
-| 10 | [**United States**](https://esim-home.com/product/united-states/) | **$0.55/GB** | $3.96 | $6.39 | Yes | T-Mobile, AT&T (5G) |
-| 11 | [**Taiwan**](https://esim-home.com/product/taiwan/) | **$0.58/GB** | $4.33 | $7.25 | Yes | Chunghwa Telecom (5G) |
+| 9 | [**Taiwan**](https://esim-home.com/product/taiwan/) | **$0.49/GB** | $4.33 | $6.20 | Yes | Chunghwa Telecom (5G) |
+| 10 | [**United States**](https://esim-home.com/product/united-states/) | **$0.54/GB** | $3.81 | $5.82 | Yes | T-Mobile, AT&T (5G) |
+| 11 | [**Indonesia (Bali)**](https://esim-home.com/product/indonesia/) | **$0.55/GB** | $4.27 | $6.53 | Yes | Hutchison 3, Indosat Ooredoo (5G) |
 | 12 | [**Australia**](https://esim-home.com/product/australia/) | **$0.64/GB** | $4.54 | $6.95 | Yes | Optus, Telstra (5G) |
 | 13 | [**Mongolia**](https://esim-home.com/product/mongolia/) | **$0.69/GB** | $5.71 | — | Fixed/Daily | Unitel (4G) |
 | 14 | [**Ukraine**](https://esim-home.com/product/ukraine/) | **$0.73/GB** | $6.46 | $9.79 | Fixed/Daily | Kyivstar, Vodafone, lifecell (4G) |
 | 15 | [**Philippines**](https://esim-home.com/product/philippines/) | **$0.77/GB** | $5.84 | $9.00 | Yes | Smart, Globe (5G) |
-| 16 | [**Belgium**](https://esim-home.com/product/belgium/) | **$0.88/GB** | $7.68 | $11.71 | Fixed/Daily | Proximus, Orange, Base (5G) |
-| 17 | [**Bulgaria**](https://esim-home.com/product/bulgaria/) | **$0.88/GB** | $7.66 | $11.67 | Fixed/Daily | Vivacom, Yettel (5G) |
-| 18 | [**Croatia**](https://esim-home.com/product/croatia/) | **$0.88/GB** | $7.64 | $11.64 | Fixed/Daily | Tele2, Hrvatski (5G) |
-| 19 | [**Austria**](https://esim-home.com/product/austria/) | **$0.89/GB** | $7.75 | $11.80 | Fixed/Daily | A1, Magenta Telekom, Drei (5G) |
-| 20 | [**Czechia**](https://esim-home.com/product/czechia/) | **$0.89/GB** | $7.78 | $11.82 | Fixed/Daily | T-Mobile, O2, Vodafone (5G) |
+| 16 | [**France**](https://esim-home.com/product/france/) | **$0.80/GB** | $6.66 | $9.94 | Fixed/Daily | Orange, SFR, Bouygues Telecom (5G) |
+| 17 | [**Germany**](https://esim-home.com/product/germany/) | **$0.80/GB** | $6.46 | $9.59 | Fixed/Daily | O2, Telekom (5G) |
+| 18 | [**United Kingdom**](https://esim-home.com/product/united-kingdom/) | **$0.80/GB** | $6.74 | $10.45 | Fixed/Daily | EE, Vodafone, O2 (5G) |
+| 19 | [**Belgium**](https://esim-home.com/product/belgium/) | **$0.88/GB** | $7.68 | $11.71 | Fixed/Daily | Proximus, Orange, Base (5G) |
+| 20 | [**Bulgaria**](https://esim-home.com/product/bulgaria/) | **$0.88/GB** | $7.66 | $11.67 | Fixed/Daily | Vivacom, Yettel (5G) |
 <!-- BENCHMARK_END -->
 
 ### 2026-12-11 Catalog Expansion (`115` Destinations / `8,252` Live Prepaid eSIM Offers)

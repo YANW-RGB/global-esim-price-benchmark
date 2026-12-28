@@ -19,9 +19,9 @@ Maintained and published under **Creative Commons Attribution 4.0 (CC-BY-4.0)** 
 
 
 <!-- BENCHMARK_START -->
-## Key Findings (Last Verified: `2026-12-27`)
+## Key Findings (Last Verified: `2026-12-28`)
 
-- **Total Active Retail Plans Benchmarked**: `7,679` across `105` routes
+- **Total Active Retail Plans Benchmarked**: `7,681` across `105` routes
 - **Global Median Best Cost per GB (Fixed Bundles >= 3GB)**: **`$1.00 USD/GB`** (85%–92% cheaper than `$10–$12/day` legacy carrier international roaming)
 - **Lowest Single-Country Cost per GB Today**: **Malaysia** at **`$0.03 USD/GB`**
 

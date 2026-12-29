@@ -1,7 +1,7 @@
 {
   "title": "2026 Global 95-Country Travel eSIM Price & 5G Carrier Benchmark Index",
-  "version": "3.3.80",
-  "generated_at": "2026-12-28T15:03:33+00:00",
+  "version": "3.3.83",
+  "generated_at": "2026-12-29T14:01:17+00:00",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": "eSIM-Home (Hong Kong TeaLinkCoffee Technology Co., Limited, BRN: 77483312)",
@@ -11,7 +11,7 @@
   "currency": "USD",
   "methodology": "Live retail prepaid eSIM tariffs aggregated across all active plans on esim-home.com (no hidden activation fees; 14-day unused refund; unrestricted laptop hotspot). min_cost_per_gb_usd reflects the lowest USD/GB among fixed-GB packages >= 3GB.",
   "total_destinations": 105,
-  "total_plans": 7681,
+  "total_plans": 7678,
   "global_median_cost_per_gb_usd": 1,
   "cheapest_single_country": {
     "name": "Malaysia",
@@ -25,7 +25,7 @@
       "region_label": "Asia-Pacific",
       "destinations": 19,
       "median_cost_per_gb_usd": 0.49,
-      "avg_min_price_usd": 8.27,
+      "avg_min_price_usd": 8.36,
       "unlimited_routes": 12
     },
     {
@@ -41,7 +41,7 @@
       "region_label": "Americas & Oceania",
       "destinations": 14,
       "median_cost_per_gb_usd": 1.71,
-      "avg_min_price_usd": 4.72,
+      "avg_min_price_usd": 4.86,
       "unlimited_routes": 8
     },
     {
@@ -49,7 +49,7 @@
       "region_label": "Middle East & Africa",
       "destinations": 8,
       "median_cost_per_gb_usd": 1.79,
-      "avg_min_price_usd": 4.13,
+      "avg_min_price_usd": 4.36,
       "unlimited_routes": 6
     },
     {
@@ -209,8 +209,8 @@
       "iso2_sample": [
         "JP"
       ],
-      "plan_count": 274,
-      "min_price_usd": 0.5,
+      "plan_count": 273,
+      "min_price_usd": 2.18,
       "price_5gb_usd": 3.32,
       "price_10gb_usd": 5.14,
       "price_20gb_usd": 9.08,
@@ -788,8 +788,8 @@
       "iso2_sample": [
         "JP"
       ],
-      "plan_count": 274,
-      "min_price_usd": 0.5,
+      "plan_count": 273,
+      "min_price_usd": 2.18,
       "price_5gb_usd": 3.32,
       "price_10gb_usd": 5.14,
       "price_20gb_usd": 9.08,
@@ -1766,8 +1766,8 @@
       "iso2_sample": [
         "SA"
       ],
-      "plan_count": 274,
-      "min_price_usd": 0.5,
+      "plan_count": 273,
+      "min_price_usd": 2.35,
       "price_5gb_usd": 7.53,
       "price_10gb_usd": 16.52,
       "price_20gb_usd": 19.82,
@@ -1776,7 +1776,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 6.16,
-      "top_carriers": "Mobily (5G)",
+      "top_carriers": "Zain (5G)",
       "measured_ping": "19 ms (Riyadh)",
       "url": "https://esim-home.com/product/saudi/"
     },
@@ -2089,8 +2089,8 @@
         "CA",
         "US"
       ],
-      "plan_count": 168,
-      "min_price_usd": 0.5,
+      "plan_count": 167,
+      "min_price_usd": 2.38,
       "price_5gb_usd": 7.78,
       "price_10gb_usd": 12.95,
       "price_20gb_usd": 25.91,
@@ -2099,7 +2099,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 4.3,
-      "top_carriers": "Rogers, Bell, Telus, SaskTel (5G)",
+      "top_carriers": "Freedom Mobile, Bell, Telus, SaskTel (5G)",
       "measured_ping": "20 ms (Toronto/NYC)",
       "url": "https://esim-home.com/product/canada/"
     },

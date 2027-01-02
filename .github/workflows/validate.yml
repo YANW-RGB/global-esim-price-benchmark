@@ -1,0 +1,66 @@
+name: Validate Dataset & Governance
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Syntax check updater script
+        run: python -m py_compile scripts/update_benchmark.py
+
+      - name: Validate CSV, JSON, CFF metadata, geo-exclusion filter & hygiene
+        run: |
+          python - << 'EOF'
+          import csv, json, pathlib, re
+
+          # 1. JSON files parse cleanly
+          bj = json.loads(pathlib.Path("data/esim_price_benchmark.json").read_text(encoding="utf-8"))
+          sj = json.loads(pathlib.Path("summary/2027-regional-summary.json").read_text(encoding="utf-8"))
+          assert bj and sj, "Empty JSON payload"
+
+          # 2. CSV row count, outlier floor, and zero restricted-jurisdiction leaks
+          excl = re.compile(r"(china|hong kong|macau|macao|taiwan|russia|russian|belarus|china mobile|china unicom|china telecom)", re.I)
+          with open("data/esim_price_benchmark.csv", encoding="utf-8", newline="") as f:
+              rows = list(csv.DictReader(f))
+          assert len(rows) >= 85, f"Unexpected CSV row count: {len(rows)}"
+          for r in rows:
+              blob = " ".join(str(r.get(k, "")) for k in ("slug", "name", "top_carriers", "measured_ping", "url"))
+              assert not excl.search(blob), f"Restricted geo leak in CSV: {r.get('slug')}"
+              v = r.get("min_cost_per_gb_usd") or r.get("best_cost_per_gb_usd") or ""
+              if v:
+                  assert float(v) >= 0.08, f"Outlier USD/GB in CSV: {r.get('slug')}={v}"
+
+          # 3. CITATION.cff sanity check
+          cff = pathlib.Path("CITATION.cff").read_text(encoding="utf-8")
+          for req in ("cff-version: 1.2.0", "license: CC-BY-4.0", "esim-home-mcp"):
+              assert req in cff, f"Missing {req!r} in CITATION.cff"
+
+          # 4. Governance & AI-discovery hygiene
+          banned = ("esim15", "60-second", "60 seconds", "tier-1", "zero-fup", "utm_")
+          for fp in ("CONTRIBUTING.md", "SECURITY.md", "CODE_OF_CONDUCT.md", "llms.txt",
+                     ".github/ISSUE_TEMPLATE/data_issue.md", ".github/PULL_REQUEST_TEMPLATE.md"):
+              low = pathlib.Path(fp).read_text(encoding="utf-8").lower()
+              for b in banned:
+                  assert b not in low, f"Banned token {b!r} in {fp}"
+              # Check no geo leaks outside publisher legal entity name
+              scrubbed = low.replace("hong kong tealinkcoffee technology co., limited", "")
+              assert not excl.search(scrubbed), f"Geo leak in {fp}"
+
+          print(f"VALIDATE_OK rows={len(rows)} summary_keys={len(sj)}")
+          EOF

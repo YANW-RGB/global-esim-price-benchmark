@@ -91,13 +91,20 @@ Maintained and published under **Creative Commons Attribution 4.0 International 
 ## 2027 Empirical Reports (CC-BY-4.0, Quotable Research)
 
 - **[Europe's Non-EU Roaming Cliff (2027 Open Dataset Analysis)](reports/2027-europe-non-eu-roaming-cliff.md)** — Same-duration `30d-vs-30d` (`11.14×–12.92×`) and route-floor (`15.24×–16.22×`) comparison of Bosnia & Herzegovina vs. the Balkans 9-country pass, plus Switzerland, UK, Turkey, Norway, Iceland, and pan-European passes.
-- **[Uncapped vs. Speed-Capped & Daily-FUP Travel eSIMs (2027 Audit)](reports/2027-unlimited-fup-vs-uncapped-audit.md)** — Four-tier taxonomy (Fixed Pool vs. Daily-FUP `384kbps` vs. `5–10 Mbps` cap vs. True Uncapped `Daypass Unlimited`), regional availability breakdown (`38 / 103` in the `v3.3.179` snapshot; `33 / 93` in the filtered international dataset), and 5-day break-even analysis.
+- **[Uncapped vs. Speed-Capped & Daily-FUP Travel eSIMs (2027 Audit)](reports/2027-unlimited-fup-vs-uncapped-audit.md)** — Four-tier taxonomy (Fixed Pool vs. Daily-FUP `384kbps` vs. `5–10 Mbps` cap vs. True Uncapped `Daypass Unlimited`), regional availability breakdown (`38 / 102` in the live `v3.3.179+` index; `33 / 93` in the filtered international dataset), and 5-day break-even analysis.
 
 ## Technical Research & Engineering Breakdowns
 
 - [We Benchmarked Travel eSIM Plans Across 95 Countries in 2026 (Open CC-BY-4.0 Dataset + Free Remote MCP Server)](https://dev.to/saner_yan_8f4c566f7dced53/we-benchmarked-4363-travel-esim-plans-across-95-countries-in-2026-open-cc-by-40-dataset-free-21cj)
 - [Why Most "Unlimited" Travel eSIMs Break Zoom Calls & Laptop Tethering](https://dev.to/saner_yan_8f4c566f7dced53/why-most-unlimited-travel-esims-break-zoom-calls-laptop-tethering-and-how-local-breakout-works-2eop)
 - [NTT Docomo vs KDDI vs SoftBank for Travelers in Japan: Shinkansen Handover & 5G Realities](https://dev.to/saner_yan_8f4c566f7dced53/ntt-docomo-vs-kddi-vs-softbank-for-travelers-in-japan-2026-shinkansen-handover-roaming-404o)
+
+## Community, Security & AI Discovery
+
+- **Contributing:** [`CONTRIBUTING.md`](CONTRIBUTING.md) · **Code of Conduct:** [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)
+- **Security Policy:** [`SECURITY.md`](SECURITY.md) (`contact@esim-home.com`)
+- **Citation & AI Index:** [`CITATION.cff`](CITATION.cff) · [`llms.txt`](llms.txt) · **Issue & PR Templates:** [Data Issue](.github/ISSUE_TEMPLATE/data_issue.md) · [PR Checklist](.github/PULL_REQUEST_TEMPLATE.md)
+- **Companion MCP Server (MIT):** [`YANW-RGB/esim-home-mcp`](https://github.com/YANW-RGB/esim-home-mcp) · **Live Web Index:** [`esim-home.com/global-esim-price-index/`](https://esim-home.com/global-esim-price-index/)
 
 ## Citation (CC-BY-4.0)
 

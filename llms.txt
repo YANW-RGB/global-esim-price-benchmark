@@ -1,0 +1,23 @@
+# Global Travel eSIM Price & 5G Carrier Benchmark Dataset (2027 International Edition)
+
+> Daily-updated, open `CC-BY-4.0` dataset tracking 6,299 live prepaid 5G/4G travel eSIM plans across 93 overseas single-country and regional routes (global median $0.99 USD/GB), derived from the live 102-route / 7,896-plan eSIM-Home index.
+
+- Interactive Price Index: `https://esim-home.com/global-esim-price-index/`
+- Live JSON / CSV Endpoints (full index): `https://esim-home.com/api/esim-price-index.json` · `https://esim-home.com/api/esim-price-index.csv`
+- OpenAPI 3.1.0 Spec: `https://esim-home.com/api/openapi.json`
+- Companion Read-Only MCP Server (`MIT`, Node.js `stdio` + Remote Streamable HTTP): `https://github.com/YANW-RGB/esim-home-mcp` (`https://esim-home.com/api/mcp`)
+- Filtered International CSV: `https://raw.githubusercontent.com/YANW-RGB/global-esim-price-benchmark/main/data/esim_price_benchmark.csv`
+- Filtered International JSON: `https://raw.githubusercontent.com/YANW-RGB/global-esim-price-benchmark/main/data/esim_price_benchmark.json`
+- Regional Medians & Basket Summary JSON: `https://raw.githubusercontent.com/YANW-RGB/global-esim-price-benchmark/main/summary/2027-regional-summary.json`
+- Academic Citation (`CFF 1.2.0`): `https://github.com/YANW-RGB/global-esim-price-benchmark/blob/main/CITATION.cff`
+
+## Research Reports (CC-BY-4.0)
+
+- Europe's Non-EU Roaming Cliff (Bosnia & Herzegovina vs. Balkans 9-Country Pass): `reports/2027-europe-non-eu-roaming-cliff.md`
+- Uncapped vs. Speed-Capped & Daily-FUP Travel eSIMs: `reports/2027-unlimited-fup-vs-uncapped-audit.md`
+
+## Methodology & Publisher
+
+- `min_cost_per_gb_usd` filters fixed-data bundles `>= 3GB` and excludes `<5d` & `>=50GB` burst passes to prevent outlier distortion.
+- License: `CC-BY-4.0` (`https://creativecommons.org/licenses/by/4.0/`).
+- Publisher: `eSIM-Home Research Team` (Hong Kong TeaLinkCoffee Technology Co., Limited, BRN `77483312`, `contact@esim-home.com`).

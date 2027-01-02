@@ -9,6 +9,19 @@ JSON_URL = "https://esim-home.com/api/esim-price-index.json"
 CSV_URL = "https://esim-home.com/api/esim-price-index.csv"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOC_RE = re.compile(r"https://esim-home\.com/(?:zh|ja|ko|de|es|it|ru|ar)/product/")
+EXCL_OVERSEAS_RE = re.compile(r"\b(?:china|hong kong|macau|macao|taiwan|russia|belarus|global|orange world|balkans|caribbean|scandinavia|gcc|mena|latam)\b", re.I)
+
+
+def is_international_single_country(dest: dict) -> bool:
+    """Keep overseas single-country routes only for the public README Top-20 table."""
+    if dest.get("region") == "regional":
+        return False
+    if int(dest.get("countries_covered") or 0) != 1:
+        return False
+    if dest.get("min_cost_per_gb_usd") is None:
+        return False
+    blob = f"{dest.get('slug', '')} {dest.get('name', '')}"
+    return not EXCL_OVERSEAS_RE.search(blob)
 
 
 def fetch_text(url: str) -> str:
@@ -50,7 +63,11 @@ def main() -> None:
         "| Rank | Country | Best Cost / GB | 5GB Tier | 10GB Tier | Daypass Unlimited | Local Partner Carriers |",
         "| :---: | :--- | :---: | :---: | :---: | :---: | :--- |",
     ]
-    for i, tv in enumerate(idx["top_20_best_value"], 1):
+    top_int = sorted(
+        (d for d in idx["destinations"] if is_international_single_country(d)),
+        key=lambda d: (float(d["min_cost_per_gb_usd"]), float(d.get("avg_cost_per_gb_usd") or 999.0)),
+    )[:20]
+    for i, tv in enumerate(top_int, 1):
         p5 = f"${tv['price_5gb_usd']:.2f}" if tv["price_5gb_usd"] is not None else "—"
         p10 = f"${tv['price_10gb_usd']:.2f}" if tv["price_10gb_usd"] is not None else "—"
         unl = "Yes" if tv["has_unlimited"] else "Fixed/Daily"
@@ -67,7 +84,8 @@ def main() -> None:
         f"- **Lowest Single-Country Cost per GB Today**: **{idx['cheapest_single_country']['name']}** at **`${idx['cheapest_single_country']['min_cost_per_gb_usd']:.2f} USD/GB`** (`10GB` tier: `${idx['cheapest_single_country']['price_10gb_usd']:.2f}`)\n\n"
         f"### Regional Cost-per-GB Averages (USD)\n\n"
         + "\n".join(reg_lines)
-        + "\n\n### Top 20 Best-Value Single-Country Travel eSIM Markets (Lowest USD/GB)\n\n"
+        + "\n\n### Top 20 Best-Value International Single-Country Travel eSIM Markets (Lowest USD/GB)\n\n"
+        + f"*Filtered to overseas single-country routes (excluding Greater China and sanctioned jurisdictions); full live {dest_count}-route index remains available in `data/esim_price_benchmark.{{csv,json}}`.*\n\n"
         + "\n".join(top_lines)
         + "\n<!-- BENCHMARK_END -->"
     )

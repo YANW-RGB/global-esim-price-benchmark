@@ -31,7 +31,7 @@ Retail travel eSIMs marketed as "unlimited" typically fall into one of four tech
 | :--- | :---: | :---: | :---: | :---: |
 | **Asia-Pacific** | 19 | 12 | 63% | `$0.49/GB` |
 | **Middle East & Africa** | 8 | 6 | 75% | `$1.59/GB` |
-| **Americas & Oceania** | 14 | 8 | 57% | `$1.72/GB` |
+| **Americas & Oceania** | 14 | 8 | 57% | `$1.55/GB` |
 | **Multi-Country Regional** | 22 | 10 | 45% | `$1.10/GB` |
 | **Europe** *(single-country)* | 40 | 2 | 5% | `$0.98/GB` |
 | **Global Total** | **103** | **38** | **37%** | **`$1.00/GB`** |

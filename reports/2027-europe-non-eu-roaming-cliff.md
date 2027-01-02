@@ -1,6 +1,6 @@
 # Europe's Non-EU Roaming Cliff (2027 Open Dataset Analysis)
 
-**Published:** `2027-01-02` · **API Baseline:** `v3.3.176` (`7,919` active retail prepaid plans across `103` direct routes)  
+**Published:** `2027-01-02` · **API Baseline:** `v3.3.177` (`7,907` active retail prepaid plans across `103` direct routes)  
 **License:** `CC-BY-4.0` · **Source Data:** [`data/esim_price_benchmark.json`](../data/esim_price_benchmark.json) · [`CSV`](../data/esim_price_benchmark.csv) · [`Interactive Index`](https://esim-home.com/global-esim-price-index/)
 
 > **Methodology Note:** EU/EEA "Roam Like at Home" protections do **not** cover non-EU Balkan states, Switzerland, the United Kingdom, or Turkey (carrier policies vary). All USD prices below reflect live retail prepaid eSIM tariffs with zero activation fees, unrestricted Personal Hotspot, and a 14-day refund guarantee for unused, uninstalled profiles. To prevent apples-to-oranges distortion, we explicitly separate **same-duration `30d-vs-30d` retail list comparisons** from **cross-validity `min-vs-min` floor snapshots**.
@@ -20,7 +20,7 @@ Comparing strictly **30-day** validity tiers side by side (eliminating validity-
 | **10GB (`30d-vs-30d`)** | **`12.58×`** | Standalone Bosnia 30-day fixed tier costs **12.58×** the regional pass |
 | **20GB (`30d-vs-30d`)** | **`12.92×`** | Standalone Bosnia 30-day fixed tier costs nearly **13×** the regional pass |
 
-*(Note: Exact 30-day SKU ratios come from the verified `v3.3.176` cross-validity retail list audit; the aggregate route JSON below reports lowest available price per basket regardless of validity window.)*
+*(Note: Exact 30-day SKU ratios come from the verified `v3.3.177` cross-validity retail list audit; the aggregate route JSON below reports lowest available price per basket regardless of validity window.)*
 
 ### B. Aggregate Route Floor Snapshot (`min-vs-min`, from `data/esim_price_benchmark.json`)
 
@@ -35,7 +35,7 @@ Comparing strictly **30-day** validity tiers side by side (eliminating validity-
 
 ---
 
-## 2. Full Balkans & Southeastern Europe Matrix (`v3.3.176`, USD)
+## 2. Full Balkans & Southeastern Europe Matrix (`v3.3.177`, USD)
 
 | Route | Countries | Plans | 5GB Floor | 10GB Floor | 20GB Floor | Best $/GB | Avg $/GB | 5G | Daypass Unlimited | Carriers & Measured Ping |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -87,6 +87,6 @@ Not every non-EU European market shows a Balkan-style cliff. High-volume inbound
   year         = {2027},
   publisher    = {Hong Kong TeaLinkCoffee Technology Co., Limited},
   url          = {https://github.com/YANW-RGB/global-esim-price-benchmark/blob/main/reports/2027-europe-non-eu-roaming-cliff.md},
-  note         = {Live API v3.3.176 (7,919 plans across 103 routes), CC-BY-4.0}
+  note         = {Live API v3.3.177 (7,907 plans across 103 routes), CC-BY-4.0}
 }
 ```

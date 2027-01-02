@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "title": "2027 Global Travel eSIM Regional Pricing Summary",
-  "api_version": "3.3.176",
-  "generated_at": "2027-01-02T07:06:11+00:00",
+  "api_version": "3.3.177",
+  "generated_at": "2027-01-02T08:09:40+00:00",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": "eSIM-Home (Hong Kong TeaLinkCoffee Technology Co., Limited, BRN: 77483312)",
@@ -13,9 +13,9 @@
   "daily_pass_annotations_fixed_in_v33176": 287,
   "global_metrics": {
     "total_routes": 103,
-    "single_country_routes": 67,
+    "single_country_routes": 68,
     "regional_and_global_routes": 35,
-    "total_active_plans": 7919,
+    "total_active_plans": 7907,
     "routes_with_5g": 88,
     "routes_with_daypass_unlimited": 38,
     "outliers_below_0_08_usd_per_gb": 0,
@@ -66,7 +66,7 @@
       "region_label": "Middle East & Africa",
       "destinations": 8,
       "median_cost_per_gb_usd": 1.59,
-      "avg_min_price_usd": 4.3,
+      "avg_min_price_usd": 4.33,
       "unlimited_routes": 6
     },
     {
@@ -74,7 +74,7 @@
       "region_label": "Multi-Country Regional",
       "destinations": 22,
       "median_cost_per_gb_usd": 1.1,
-      "avg_min_price_usd": 11.51,
+      "avg_min_price_usd": 11.52,
       "unlimited_routes": 10
     }
   ],
@@ -115,14 +115,14 @@
       "destination": "Malaysia",
       "slug": "instant-4g-5g-connectivity-across-peninsular-and-borneomalaysia-esim-home",
       "min_cost_per_gb_usd": 0.09,
-      "avg_cost_per_gb_usd": 0.63,
+      "avg_cost_per_gb_usd": 0.55,
       "price_5gb_usd": 3.24,
       "price_10gb_usd": 4.4,
       "price_20gb_usd": 7.87,
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "plan_count": 196,
+      "plan_count": 194,
       "url": "https://esim-home.com/product/instant-4g-5g-connectivity-across-peninsular-and-borneomalaysia-esim-home/"
     },
     {
@@ -136,7 +136,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.57,
-      "plan_count": 230,
+      "plan_count": 229,
       "url": "https://esim-home.com/product/singapore/"
     },
     {
@@ -192,7 +192,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 1.87,
-      "plan_count": 282,
+      "plan_count": 283,
       "url": "https://esim-home.com/product/japan/"
     },
     {
@@ -241,14 +241,14 @@
       "destination": "Indonesia (Bali)",
       "slug": "indonesia",
       "min_cost_per_gb_usd": 0.59,
-      "avg_cost_per_gb_usd": 1.23,
+      "avg_cost_per_gb_usd": 1.22,
       "price_5gb_usd": 4.27,
       "price_10gb_usd": 6.53,
       "price_20gb_usd": 13.08,
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.61,
-      "plan_count": 192,
+      "plan_count": 193,
       "url": "https://esim-home.com/product/indonesia/"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "title": "2027 Global 103-Route Travel eSIM Price & 5G Carrier Benchmark Index",
-  "version": "3.3.176",
-  "generated_at": "2027-01-02T07:06:11+00:00",
+  "version": "3.3.177",
+  "generated_at": "2027-01-02T08:09:40+00:00",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": "eSIM-Home (Hong Kong TeaLinkCoffee Technology Co., Limited, BRN: 77483312)",
@@ -11,7 +11,7 @@
   "currency": "USD",
   "methodology": "Live retail prepaid eSIM tariffs aggregated across all active plans on esim-home.com (no hidden activation fees; 14-day unused refund; unrestricted laptop hotspot). min_cost_per_gb_usd reflects the lowest USD/GB among fixed-GB packages >= 3GB.",
   "total_destinations": 103,
-  "total_plans": 7919,
+  "total_plans": 7907,
   "global_median_cost_per_gb_usd": 1,
   "cheapest_single_country": {
     "name": "Malaysia",
@@ -49,7 +49,7 @@
       "region_label": "Middle East & Africa",
       "destinations": 8,
       "median_cost_per_gb_usd": 1.59,
-      "avg_min_price_usd": 4.3,
+      "avg_min_price_usd": 4.33,
       "unlimited_routes": 6
     },
     {
@@ -57,7 +57,7 @@
       "region_label": "Multi-Country Regional",
       "destinations": 22,
       "median_cost_per_gb_usd": 1.1,
-      "avg_min_price_usd": 11.51,
+      "avg_min_price_usd": 11.52,
       "unlimited_routes": 10
     }
   ],
@@ -71,13 +71,13 @@
       "iso2_sample": [
         "MY"
       ],
-      "plan_count": 196,
+      "plan_count": 194,
       "min_price_usd": 1.86,
       "price_5gb_usd": 3.24,
       "price_10gb_usd": 4.4,
       "price_20gb_usd": 7.87,
       "min_cost_per_gb_usd": 0.09,
-      "avg_cost_per_gb_usd": 0.63,
+      "avg_cost_per_gb_usd": 0.55,
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
@@ -94,7 +94,7 @@
       "iso2_sample": [
         "SG"
       ],
-      "plan_count": 230,
+      "plan_count": 229,
       "min_price_usd": 1.86,
       "price_5gb_usd": 3.24,
       "price_10gb_usd": 4.4,
@@ -209,7 +209,7 @@
       "iso2_sample": [
         "JP"
       ],
-      "plan_count": 282,
+      "plan_count": 283,
       "min_price_usd": 1.94,
       "price_5gb_usd": 3.32,
       "price_10gb_usd": 5.14,
@@ -301,13 +301,13 @@
       "iso2_sample": [
         "ID"
       ],
-      "plan_count": 192,
+      "plan_count": 193,
       "min_price_usd": 2.05,
       "price_5gb_usd": 4.27,
       "price_10gb_usd": 6.53,
       "price_20gb_usd": 13.08,
       "min_cost_per_gb_usd": 0.59,
-      "avg_cost_per_gb_usd": 1.23,
+      "avg_cost_per_gb_usd": 1.22,
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.61,
@@ -557,13 +557,13 @@
       "iso2_sample": [
         "MY"
       ],
-      "plan_count": 196,
+      "plan_count": 194,
       "min_price_usd": 1.86,
       "price_5gb_usd": 3.24,
       "price_10gb_usd": 4.4,
       "price_20gb_usd": 7.87,
       "min_cost_per_gb_usd": 0.09,
-      "avg_cost_per_gb_usd": 0.63,
+      "avg_cost_per_gb_usd": 0.55,
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
@@ -580,7 +580,7 @@
       "iso2_sample": [
         "SG"
       ],
-      "plan_count": 230,
+      "plan_count": 229,
       "min_price_usd": 1.86,
       "price_5gb_usd": 3.24,
       "price_10gb_usd": 4.4,
@@ -788,7 +788,7 @@
       "iso2_sample": [
         "JP"
       ],
-      "plan_count": 282,
+      "plan_count": 283,
       "min_price_usd": 1.94,
       "price_5gb_usd": 3.32,
       "price_10gb_usd": 5.14,
@@ -1004,13 +1004,13 @@
       "iso2_sample": [
         "ID"
       ],
-      "plan_count": 192,
+      "plan_count": 193,
       "min_price_usd": 2.05,
       "price_5gb_usd": 4.27,
       "price_10gb_usd": 6.53,
       "price_20gb_usd": 13.08,
       "min_cost_per_gb_usd": 0.59,
-      "avg_cost_per_gb_usd": 1.23,
+      "avg_cost_per_gb_usd": 1.22,
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.61,
@@ -2607,7 +2607,7 @@
         "UY",
         "CL"
       ],
-      "plan_count": 210,
+      "plan_count": 199,
       "min_price_usd": 2.79,
       "price_5gb_usd": 12.75,
       "price_10gb_usd": 19.13,
@@ -2764,7 +2764,7 @@
         "QA"
       ],
       "plan_count": 21,
-      "min_price_usd": 5.65,
+      "min_price_usd": 5.91,
       "price_5gb_usd": 18.92,
       "price_10gb_usd": 31.56,
       "price_20gb_usd": 48.2,
@@ -2798,7 +2798,7 @@
         "BB"
       ],
       "plan_count": 27,
-      "min_price_usd": 4.6,
+      "min_price_usd": 4.66,
       "price_5gb_usd": null,
       "price_10gb_usd": null,
       "price_20gb_usd": null,
@@ -2832,12 +2832,12 @@
         "BB"
       ],
       "plan_count": 27,
-      "min_price_usd": 4.98,
+      "min_price_usd": 5.11,
       "price_5gb_usd": null,
       "price_10gb_usd": null,
       "price_20gb_usd": null,
       "min_cost_per_gb_usd": 2.61,
-      "avg_cost_per_gb_usd": 6.75,
+      "avg_cost_per_gb_usd": 6.76,
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,

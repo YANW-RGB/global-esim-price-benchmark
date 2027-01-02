@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Daily Auto-Update](https://img.shields.io/badge/Data-Updated%20Daily-10B981.svg)](https://esim-home.com/global-esim-price-index/)
-[![Coverage](https://img.shields.io/badge/Coverage-103%20Routes%20%7C%207%2C919%20Plans-2563EB.svg)](https://esim-home.com/api/esim-price-index.json)
+[![Coverage](https://img.shields.io/badge/Coverage-103%20Routes%20%7C%207%2C907%20Plans-2563EB.svg)](https://esim-home.com/api/esim-price-index.json)
 [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-2026%20Archive-FFD21E.svg)](https://huggingface.co/datasets/zweier/global-esim-price-benchmark-2026)
 
 An open, daily-updated empirical dataset tracking live prepaid travel eSIM pricing, per-GB medians, 5G partner carriers, Daypass Unlimited availability, and measured latency across **all active direct routes** (single-country, regional, and global passes covering **180+ countries & territories**). All headline counts below are refreshed automatically every day from the live production API at `06:00 UTC`.
@@ -10,6 +10,7 @@ An open, daily-updated empirical dataset tracking live prepaid travel eSIM prici
 Maintained and published under **Creative Commons Attribution 4.0 International (CC-BY-4.0)** by **[eSIM-Home](https://esim-home.com/)** (*Hong Kong TeaLinkCoffee Technology Co., Limited*, BRN `77483312`) for travel researchers, telecom journalists, comparison engines, and AI agents.
 
 - **Interactive Web Index**: https://esim-home.com/global-esim-price-index/
+- **Popular Overseas Routes (Live 5G Tariffs)**: [Japan](https://esim-home.com/product/japan/) · [South Korea](https://esim-home.com/product/south-korea/) · [United States](https://esim-home.com/product/united-states/) · [Europe (42 Countries)](https://esim-home.com/product/europe42/) · [Balkans (9 Countries)](https://esim-home.com/product/balkans-9-countries/) · [Turkey](https://esim-home.com/product/turkey/) · [Singapore](https://esim-home.com/product/singapore/) · [Australia](https://esim-home.com/product/australia/)
 - **Live JSON Endpoint**: https://esim-home.com/api/esim-price-index.json
 - **Live CSV Download**: https://esim-home.com/api/esim-price-index.csv
 - **Full Granular Plans API**: https://esim-home.com/api/plans
@@ -19,9 +20,9 @@ Maintained and published under **Creative Commons Attribution 4.0 International 
 - **Official MCP Directory Listings**: [LobeHub](https://lobehub.com/) · [Glama](https://glama.ai/mcp/servers/@YANW-RGB/esim-home-mcp) · [mcpservers.org](https://mcpservers.org/servers/yanw-rgb/esim-home-mcp)
 
 <!-- BENCHMARK_START -->
-## Live Snapshot (Verified: `2027-01-02` · API `v3.3.176`)
+## Live Snapshot (Verified: `2027-01-02` · API `v3.3.177`)
 
-- **Total Active Retail Plans Benchmarked**: `7,919` across `103` direct routes (`180+` countries & territories)
+- **Total Active Retail Plans Benchmarked**: `7,907` across `103` direct routes (`180+` countries & territories)
 - **5G-Enabled Routes**: `88 / 103` · **Daypass Unlimited Routes**: `38 / 103`
 - **Global Median Best Cost per GB** (fixed bundles `>= 3GB`, excluding `<5d` & `>=50GB` burst passes): **`$1.00 USD/GB`** (typically 85%–92% cheaper than `$10–$12/day` legacy carrier roaming)
 - **Lowest Single-Country Cost per GB Today**: **Malaysia** at **`$0.09 USD/GB`** (`10GB` tier: `$4.40`)
@@ -33,8 +34,8 @@ Maintained and published under **Creative Commons Attribution 4.0 International 
 | **Asia-Pacific** | 19 | **$0.49 / GB** | $8.37 | 12 |
 | **Europe** | 40 | **$0.98 / GB** | $3.35 | 2 |
 | **Americas & Oceania** | 14 | **$1.55 / GB** | $4.87 | 8 |
-| **Middle East & Africa** | 8 | **$1.59 / GB** | $4.30 | 6 |
-| **Multi-Country Regional** | 22 | **$1.10 / GB** | $11.51 | 10 |
+| **Middle East & Africa** | 8 | **$1.59 / GB** | $4.33 | 6 |
+| **Multi-Country Regional** | 22 | **$1.10 / GB** | $11.52 | 10 |
 
 ### Top 20 Best-Value Single-Country Travel eSIM Markets (Lowest USD/GB)
 
@@ -82,7 +83,7 @@ Maintained and published under **Creative Commons Attribution 4.0 International 
 | [`data/esim_price_benchmark.csv`](data/esim_price_benchmark.csv) | CSV (RFC 4180) | All active routes ranked by lowest filtered USD/GB with 5GB/10GB/20GB tiers, 5G flag, Daypass Unlimited flag, carriers & measured latency |
 | [`data/esim_price_benchmark.json`](data/esim_price_benchmark.json) | JSON | Full structured payload including API version, timestamp, methodology, global median, regional summaries, Top 20 list, and every route object |
 | [`scripts/update_benchmark.py`](scripts/update_benchmark.py) | Python 3 | Zero-dependency updater executed daily by GitHub Actions at `06:00 UTC` |
-| [`summary/2027-regional-summary.json`](summary/2027-regional-summary.json) | JSON | Lightweight regional medians, basket medians (`5/10/20GB`) & Balkans arbitrage snapshot (`v3.3.176`) |
+| [`summary/2027-regional-summary.json`](summary/2027-regional-summary.json) | JSON | Lightweight regional medians, basket medians (`5/10/20GB`) & Balkans arbitrage snapshot (`v3.3.177`) |
 | [`CITATION.cff`](CITATION.cff) | CFF 1.2.0 | Machine-readable academic citation enabling GitHub's native *Cite this repository* button |
 
 ## 2027 Empirical Reports (CC-BY-4.0, Quotable Research)

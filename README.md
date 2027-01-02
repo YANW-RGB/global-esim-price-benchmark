@@ -20,7 +20,7 @@ Maintained and published under **Creative Commons Attribution 4.0 International 
 - **Official MCP Directory Listings**: [LobeHub](https://lobehub.com/) · [Glama](https://glama.ai/mcp/servers/@YANW-RGB/esim-home-mcp) · [mcpservers.org](https://mcpservers.org/servers/yanw-rgb/esim-home-mcp)
 
 <!-- BENCHMARK_START -->
-## Live Snapshot (Verified: `2027-01-02` · API `v3.3.179.2`)
+## Live Snapshot (Verified: `2027-01-02` · API `v3.3.179.3`)
 
 - **Total Active Retail Plans Benchmarked**: `7,896` across `102` direct routes (`180+` countries & territories)
 - **5G-Enabled Routes**: `87 / 102` · **Daypass Unlimited Routes**: `38 / 102`

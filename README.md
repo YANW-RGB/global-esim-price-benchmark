@@ -85,21 +85,19 @@ Maintained and published under **Creative Commons Attribution 4.0 International 
 | [`data/esim_price_benchmark.csv`](data/esim_price_benchmark.csv) | CSV (RFC 4180) | All active routes ranked by lowest filtered USD/GB with 5GB/10GB/20GB tiers, 5G flag, Daypass Unlimited flag, carriers & measured latency |
 | [`data/esim_price_benchmark.json`](data/esim_price_benchmark.json) | JSON | Full structured payload including API version, timestamp, methodology, global median, regional summaries, Top 20 list, and every route object |
 | [`scripts/update_benchmark.py`](scripts/update_benchmark.py) | Python 3 | Zero-dependency updater executed daily by GitHub Actions at `06:00 UTC` |
-| [`summary/2027-regional-summary.json`](summary/2027-regional-summary.json) | JSON | Lightweight regional medians, basket medians (`5/10/20GB`) & Balkans arbitrage snapshot (`v3.3.179`) |
+| [`summary/2027-regional-summary.json`](summary/2027-regional-summary.json) | JSON | Lightweight regional medians, basket medians (`5/10/20GB`) & Balkans arbitrage snapshot (`v3.3.179.3`) |
 | [`CITATION.cff`](CITATION.cff) | CFF 1.2.0 | Machine-readable academic citation enabling GitHub's native *Cite this repository* button |
 
 ## 2027 Empirical Reports (CC-BY-4.0, Quotable Research)
 
 - **[Europe's Non-EU Roaming Cliff (2027 Open Dataset Analysis)](reports/2027-europe-non-eu-roaming-cliff.md)** — Same-duration `30d-vs-30d` (`11.14×–12.92×`) and route-floor (`15.24×–16.22×`) comparison of Bosnia & Herzegovina vs. the Balkans 9-country pass, plus Switzerland, UK, Turkey, Norway, Iceland, and pan-European passes.
-- **[Uncapped vs. Speed-Capped & Daily-FUP Travel eSIMs (2027 Audit)](reports/2027-unlimited-fup-vs-uncapped-audit.md)** — Four-tier taxonomy (Fixed Pool vs. Daily-FUP `384kbps` vs. `5–10 Mbps` cap vs. True Uncapped `Daypass Unlimited`), regional availability breakdown (`38 / 103` live routes), and 5-day break-even analysis.
+- **[Uncapped vs. Speed-Capped & Daily-FUP Travel eSIMs (2027 Audit)](reports/2027-unlimited-fup-vs-uncapped-audit.md)** — Four-tier taxonomy (Fixed Pool vs. Daily-FUP `384kbps` vs. `5–10 Mbps` cap vs. True Uncapped `Daypass Unlimited`), regional availability breakdown (`38 / 103` routes in the `v3.3.179` snapshot; `38 / 102` live), and 5-day break-even analysis.
 
 ## Technical Research & Engineering Breakdowns
 
 - [We Benchmarked Travel eSIM Plans Across 95 Countries in 2026 (Open CC-BY-4.0 Dataset + Free Remote MCP Server)](https://dev.to/saner_yan_8f4c566f7dced53/we-benchmarked-4363-travel-esim-plans-across-95-countries-in-2026-open-cc-by-40-dataset-free-21cj)
 - [Why Most "Unlimited" Travel eSIMs Break Zoom Calls & Laptop Tethering](https://dev.to/saner_yan_8f4c566f7dced53/why-most-unlimited-travel-esims-break-zoom-calls-laptop-tethering-and-how-local-breakout-works-2eop)
-- [How International Roaming eSIMs Bypass Firewalls & Cut Latency in China, Japan, and Europe](https://dev.to/saner_yan_8f4c566f7dced53/how-international-roaming-esims-bypass-firewalls-cut-latency-in-china-japan-and-europe-2026-1nek)
 - [NTT Docomo vs KDDI vs SoftBank for Travelers in Japan: Shinkansen Handover & 5G Realities](https://dev.to/saner_yan_8f4c566f7dced53/ntt-docomo-vs-kddi-vs-softbank-for-travelers-in-japan-2026-shinkansen-handover-roaming-404o)
-- [Saudi Arabia & UAE 5G Travel eSIMs: stc vs Mobily vs Zain, Dubai DXB & Haramain Rail Routing](https://dev.to/saner_yan_8f4c566f7dced53/saudi-arabia-uae-5g-travel-esims-in-2026-stc-vs-mobily-vs-zain-dubai-dxb-haramain-rail-routing-1ce5)
 
 ## Citation (CC-BY-4.0)
 

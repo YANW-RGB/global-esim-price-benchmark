@@ -9,7 +9,7 @@ rank_by_cost_per_gb,slug,destination,region,countries_covered,plan_count,startin
 8,south-korea,"South Korea",Asia-Pacific,1,110,1.87,3.65,6.29,7.81,0.39,0.63,Yes,Yes,1.82,"SK Telecom, LG U+ (5G)","17 ms (Seoul)",https://esim-home.com/product/south-korea/
 9,china-esim,"China Mainland",Asia-Pacific,1,456,1.96,3.41,4.69,8.38,0.42,0.7,Yes,Yes,2.32,"China Mobile (5G)","28 ms (Shanghai / Beijing)",https://esim-home.com/product/china-esim/
 10,europe34,"Europe Local-Route (33)","Multi-Country Regional",33,92,1.98,3.27,4.82,8.32,0.42,0.63,Yes,Yes,2.57,"Orange, SFR, Bouygues Telecom, Telekom (5G)","18 ms (Low-Latency EU)",https://esim-home.com/product/europe34/
-11,japan,Japan,Asia-Pacific,1,274,1.94,3.32,5.14,9.08,0.45,0.7,Yes,Yes,1.87,"KDDI, SoftBank (5G)","18 ms (Tokyo)",https://esim-home.com/product/japan/
+11,japan,Japan,Asia-Pacific,1,275,1.94,3.32,5.14,9.08,0.45,0.7,Yes,Yes,1.87,"KDDI, SoftBank (5G)","18 ms (Tokyo)",https://esim-home.com/product/japan/
 12,laos,Laos,Asia-Pacific,1,3,7.51,,7.51,,0.48,0.62,No,No,,"Unitel, Lao Telecom (4G)","35 ms (Vientiane)",https://esim-home.com/product/laos/
 13,china-mainland-hk-macao,"China + HK + Macau",Asia-Pacific,3,440,1.98,3.44,5.14,9.86,0.49,0.82,Yes,Yes,2.3,"China Mobile, 3, CTM (5G)","22 ms (Greater Bay)",https://esim-home.com/product/china-mainland-hk-macao/
 14,taiwan,Taiwan,Asia-Pacific,1,159,2.29,4.33,6.2,11.98,0.49,0.99,Yes,Yes,2.6,"Chunghwa Telecom (5G)","19 ms (Taipei)",https://esim-home.com/product/taiwan/
@@ -20,7 +20,7 @@ rank_by_cost_per_gb,slug,destination,region,countries_covered,plan_count,startin
 19,indonesia,"Indonesia (Bali)",Asia-Pacific,1,192,2.05,4.27,6.53,13.08,0.59,1.23,Yes,Yes,2.61,"Hutchison 3, Indosat Ooredoo (5G)","26 ms (Bali/Jakarta)",https://esim-home.com/product/indonesia/
 20,southeast-asia-5-countries,"Southeast Asia (5 Countries)","Multi-Country Regional",5,192,2.05,4.4,6.72,13.33,0.6,0.87,Yes,Yes,2.46,"Singtel, Celcom, Digi, Maxis (5G)","16 ms (SEA)",https://esim-home.com/product/southeast-asia-5-countries/
 21,asia-11-countries,"Asia (11 Countries)","Multi-Country Regional",11,112,2.11,4.87,9.39,15.07,0.66,0.98,Yes,Yes,3.71,"Singtel, Celcom, Digi, Maxis (5G)","18 ms (Multi-Asia)",https://esim-home.com/product/asia-11-countries/
-22,australia,Australia,"Americas & Oceania",1,164,1.98,4.54,6.95,13.52,0.66,0.91,Yes,Yes,2.72,"Optus, Telstra (5G)","18 ms (Sydney)",https://esim-home.com/product/australia/
+22,australia,Australia,"Americas & Oceania",1,164,1.98,4.54,6.95,13.52,0.66,0.91,Yes,Yes,2.78,"Optus, Telstra (5G)","18 ms (Sydney)",https://esim-home.com/product/australia/
 23,central-asia-4-pakistan,"Central Asia + Pakistan (4)","Multi-Country Regional",4,82,2.26,6,9.18,17.21,0.66,1.07,Yes,Yes,3.36,"Beeline, Tele2, Jazz, Ucell (5G)","34 ms (Almaty/Lahore)",https://esim-home.com/product/central-asia-4-pakistan/
 24,mongolia,Mongolia,Asia-Pacific,1,6,5.71,5.71,,,0.69,0.95,No,No,,"Unitel (4G)","28 ms (Ulaanbaatar)",https://esim-home.com/product/mongolia/
 25,ukraine,Ukraine,Europe,1,9,2.72,6.46,9.79,18.54,0.73,1.02,No,No,,"Kyivstar, Vodafone, lifecell (4G)","24 ms (Kyiv)",https://esim-home.com/product/ukraine/
@@ -41,7 +41,7 @@ rank_by_cost_per_gb,slug,destination,region,countries_covered,plan_count,startin
 40,slovakia,Slovakia,Europe,1,9,2.94,7.88,12.01,22.85,0.9,1.25,Yes,No,,"Orange, Slovak Telekom, O2 (5G)","18 ms (Bratislava)",https://esim-home.com/product/slovakia/
 41,finland,Finland,Europe,1,9,2.96,8.02,12.21,23.27,0.92,1.28,Yes,No,,"Elisa, DNA, Telia (5G)","18 ms (Helsinki)",https://esim-home.com/product/finland/
 42,france,France,Europe,1,9,2.89,6.66,9.94,18.49,0.92,1.13,Yes,No,,"Orange, SFR, Bouygues Telecom (5G)","17 ms (Paris)",https://esim-home.com/product/france/
-43,vietnam,Vietnam,Asia-Pacific,1,57,1.88,5.29,9.91,19.82,0.92,1.02,Yes,No,,"Viettel, Vinaphone (5G)","25 ms (Hanoi/HCMC)",https://esim-home.com/product/vietnam/
+43,vietnam,Vietnam,Asia-Pacific,1,58,1.88,5.29,9.91,19.82,0.92,1.02,Yes,No,,"Viettel, Vinaphone (5G)","25 ms (Hanoi/HCMC)",https://esim-home.com/product/vietnam/
 44,spain,Spain,Europe,1,18,2.98,8.16,12.48,23.79,0.94,1.55,Yes,No,,"Orange, Movistar, Vodafone, Yoigo (5G)","18 ms (Madrid)",https://esim-home.com/product/spain/
 45,malta,Malta,Europe,1,9,2.98,8.26,12.59,24.02,0.95,1.32,Yes,No,,"Epic, GO (5G)","22 ms (Valletta)",https://esim-home.com/product/malta/
 46,maldives-dhiraagu-voice,"Maldives (Dhiraagu Voice)",Asia-Pacific,1,2,74.55,,,74.55,0.96,2.34,Yes,No,,"Dhiraagu (5G)","26 ms (Male)",https://esim-home.com/product/maldives-dhiraagu-voice/

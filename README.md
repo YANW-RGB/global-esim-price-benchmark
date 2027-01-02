@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Daily Auto-Update](https://img.shields.io/badge/Data-Updated%20Daily-10B981.svg)](https://esim-home.com/global-esim-price-index/)
-[![Coverage](https://img.shields.io/badge/Coverage-103%20Routes%20%7C%207%2C910%20Plans-2563EB.svg)](https://esim-home.com/api/esim-price-index.json)
+[![Coverage](https://img.shields.io/badge/Coverage-103%20Routes%20%7C%207%2C912%20Plans-2563EB.svg)](https://esim-home.com/api/esim-price-index.json)
 [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-2026%20Archive-FFD21E.svg)](https://huggingface.co/datasets/zweier/global-esim-price-benchmark-2026)
 
 An open, daily-updated empirical dataset tracking live prepaid travel eSIM pricing, per-GB medians, 5G partner carriers, Daypass Unlimited availability, and measured latency across **all active direct routes** (single-country, regional, and global passes covering **180+ countries & territories**). All headline counts below are refreshed automatically every day from the live production API at `06:00 UTC`.
@@ -19,9 +19,9 @@ Maintained and published under **Creative Commons Attribution 4.0 International 
 - **Official MCP Directory Listings**: [LobeHub](https://lobehub.com/) · [Glama](https://glama.ai/mcp/servers/@YANW-RGB/esim-home-mcp) · [mcpservers.org](https://mcpservers.org/servers/yanw-rgb/esim-home-mcp)
 
 <!-- BENCHMARK_START -->
-## Live Snapshot (Verified: `2027-01-02` · API `v3.3.173`)
+## Live Snapshot (Verified: `2027-01-02` · API `v3.3.175`)
 
-- **Total Active Retail Plans Benchmarked**: `7,910` across `103` direct routes (`180+` countries & territories)
+- **Total Active Retail Plans Benchmarked**: `7,912` across `103` direct routes (`180+` countries & territories)
 - **5G-Enabled Routes**: `88 / 103` · **Daypass Unlimited Routes**: `38 / 103`
 - **Global Median Best Cost per GB** (fixed bundles `>= 3GB`, excluding `<5d` & `>=50GB` burst passes): **`$1.00 USD/GB`** (typically 85%–92% cheaper than `$10–$12/day` legacy carrier roaming)
 - **Lowest Single-Country Cost per GB Today**: **Malaysia** at **`$0.09 USD/GB`** (`10GB` tier: `$4.40`)

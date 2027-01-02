@@ -1,7 +1,7 @@
 {
   "title": "2027 Global 103-Route Travel eSIM Price & 5G Carrier Benchmark Index",
-  "version": "3.3.173",
-  "generated_at": "2027-01-02T04:59:58+00:00",
+  "version": "3.3.175",
+  "generated_at": "2027-01-02T06:05:55+00:00",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": "eSIM-Home (Hong Kong TeaLinkCoffee Technology Co., Limited, BRN: 77483312)",
@@ -11,7 +11,7 @@
   "currency": "USD",
   "methodology": "Live retail prepaid eSIM tariffs aggregated across all active plans on esim-home.com (no hidden activation fees; 14-day unused refund; unrestricted laptop hotspot). min_cost_per_gb_usd reflects the lowest USD/GB among fixed-GB packages >= 3GB.",
   "total_destinations": 103,
-  "total_plans": 7910,
+  "total_plans": 7912,
   "global_median_cost_per_gb_usd": 1,
   "cheapest_single_country": {
     "name": "Malaysia",
@@ -209,7 +209,7 @@
       "iso2_sample": [
         "JP"
       ],
-      "plan_count": 274,
+      "plan_count": 275,
       "min_price_usd": 1.94,
       "price_5gb_usd": 3.32,
       "price_10gb_usd": 5.14,
@@ -333,7 +333,7 @@
       "avg_cost_per_gb_usd": 0.91,
       "has_5g": true,
       "has_unlimited": true,
-      "min_unlimited_daily_usd": 2.72,
+      "min_unlimited_daily_usd": 2.78,
       "top_carriers": "Optus, Telstra (5G)",
       "measured_ping": "18 ms (Sydney)",
       "url": "https://esim-home.com/product/australia/"
@@ -788,7 +788,7 @@
       "iso2_sample": [
         "JP"
       ],
-      "plan_count": 274,
+      "plan_count": 275,
       "min_price_usd": 1.94,
       "price_5gb_usd": 3.32,
       "price_10gb_usd": 5.14,
@@ -1096,7 +1096,7 @@
       "avg_cost_per_gb_usd": 0.91,
       "has_5g": true,
       "has_unlimited": true,
-      "min_unlimited_daily_usd": 2.72,
+      "min_unlimited_daily_usd": 2.78,
       "top_carriers": "Optus, Telstra (5G)",
       "measured_ping": "18 ms (Sydney)",
       "url": "https://esim-home.com/product/australia/"
@@ -1582,7 +1582,7 @@
       "iso2_sample": [
         "VN"
       ],
-      "plan_count": 57,
+      "plan_count": 58,
       "min_price_usd": 1.88,
       "price_5gb_usd": 5.29,
       "price_10gb_usd": 9.91,

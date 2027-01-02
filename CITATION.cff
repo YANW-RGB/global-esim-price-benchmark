@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this open travel eSIM pricing benchmark in research, articles, or software, please cite it using this metadata."
-title: "2027 Global 103-Route Travel eSIM Price & 5G Carrier Benchmark Dataset"
+title: "2027 Global 102-Route Travel eSIM Price & 5G Carrier Benchmark Dataset"
 version: "2027.01.02"
 date-released: 2027-01-02
 type: dataset
@@ -12,7 +12,7 @@ authors:
   - name: "eSIM-Home Research Team"
     website: "https://esim-home.com/"
     alias: "Hong Kong TeaLinkCoffee Technology Co., Limited (HK BRN: 77483312)"
-abstract: "Open, daily-updated CC-BY-4.0 empirical dataset benchmarking 7,897 live prepaid travel eSIM plans across 103 direct single-country, regional, and global routes (180+ countries & territories). Tracks filtered USD/GB metrics (fixed bundles >= 3GB, excluding short-validity <5d >=50GB burst passes), 5GB/10GB/20GB basket prices, 5G availability (88 routes), Daypass Unlimited flags (38 routes), partner carriers, and measured latency."
+abstract: "Open, daily-updated CC-BY-4.0 empirical dataset benchmarking 7,896 live prepaid travel eSIM plans across 102 direct single-country, regional, and global routes (180+ countries & territories). Tracks filtered USD/GB metrics (fixed bundles >= 3GB, excluding short-validity <5d >=50GB burst passes), 5GB/10GB/20GB basket prices, 5G availability (87 routes), Daypass Unlimited flags (38 routes), partner carriers, and measured latency."
 keywords:
   - esim
   - travel-esim

@@ -27,6 +27,6 @@ jobs:
         run: |
           git config user.name "esim-home-benchmark-bot"
           git config user.email "contact@esim-home.com"
-          git add data/esim_price_benchmark.csv data/esim_price_benchmark.json README.md
+          git add data/esim_price_benchmark.csv data/esim_price_benchmark.json summary/2027-regional-summary.json README.md
           git diff --cached --quiet || git commit -m "chore(data): refresh live global eSIM price benchmark ($(date -u +%Y-%m-%d))"
           git push

@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Daily Auto-Update](https://img.shields.io/badge/Data-Updated%20Daily-10B981.svg)](https://esim-home.com/global-esim-price-index/)
-[![Coverage](https://img.shields.io/badge/Coverage-102%20Routes%20%7C%207%2C896%20Plans-2563EB.svg)](https://esim-home.com/api/esim-price-index.json)
+[![Coverage](https://img.shields.io/badge/Coverage-93%20Intl%20Routes%20%7C%206%2C299%20Plans-2563EB.svg)](https://esim-home.com/api/esim-price-index.json)
 [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-2026%20Archive-FFD21E.svg)](https://huggingface.co/datasets/zweier/global-esim-price-benchmark-2026)
 
 An open, daily-updated empirical dataset tracking live prepaid travel eSIM pricing, per-GB medians, 5G partner carriers, Daypass Unlimited availability, and measured latency across **all active direct routes** (single-country, regional, and global passes covering **180+ countries & territories**). All headline counts below are refreshed automatically every day from the live production API at `06:00 UTC`.
@@ -20,10 +20,10 @@ Maintained and published under **Creative Commons Attribution 4.0 International 
 - **Official MCP Directory Listings**: [LobeHub](https://lobehub.com/) · [Glama](https://glama.ai/mcp/servers/@YANW-RGB/esim-home-mcp) · [mcpservers.org](https://mcpservers.org/servers/yanw-rgb/esim-home-mcp)
 
 <!-- BENCHMARK_START -->
-## Live Snapshot (Verified: `2027-01-02` · API `v3.3.179.3`)
+## Live Snapshot (Verified: `2027-01-02` · API `v3.3.179.4` · International Edition)
 
-- **Total Active Retail Plans Benchmarked**: `7,896` across `102` direct routes (`180+` countries & territories)
-- **5G-Enabled Routes**: `87 / 102` · **Daypass Unlimited Routes**: `38 / 102`
+- **Active International Plans Benchmarked**: `6,299` across `93` direct overseas single-country & regional routes *(filtered international edition derived from the live `102`-route / `7,896`-plan index)*
+- **5G-Enabled Routes**: `80 / 93` · **Daypass Unlimited Routes**: `33 / 93`
 - **Global Median Best Cost per GB** (fixed bundles `>= 3GB`, excluding `<5d` & `>=50GB` burst passes): **`$0.99 USD/GB`** (typically 85%–92% cheaper than `$10–$12/day` legacy carrier roaming)
 - **Lowest Single-Country Cost per GB Today**: **Thailand** at **`$0.20 USD/GB`** (`10GB` tier: `$4.40`)
 
@@ -31,15 +31,15 @@ Maintained and published under **Creative Commons Attribution 4.0 International 
 
 | Region | Routes Tracked | Median Best Cost / GB (USD) | Avg Starting Price (USD) | Routes w/ Daypass Unlimited |
 | :--- | :---: | :---: | :---: | :---: |
-| **Asia-Pacific** | 19 | **$0.49 / GB** | $8.37 | 12 |
-| **Europe** | 40 | **$0.98 / GB** | $3.35 | 2 |
-| **Americas & Oceania** | 14 | **$1.55 / GB** | $4.87 | 8 |
+| **Asia-Pacific** | 15 | **$0.64 / GB** | $10.06 | 8 |
+| **Europe** | 38 | **$0.97 / GB** | $3.37 | 1 |
+| **Americas & Oceania** | 14 | **$1.54 / GB** | $4.87 | 8 |
 | **Middle East & Africa** | 8 | **$1.59 / GB** | $4.33 | 6 |
-| **Multi-Country Regional** | 21 | **$0.77 / GB** | $9.96 | 10 |
+| **Multi-Country Regional** | 18 | **$0.71 / GB** | $10.08 | 10 |
 
 ### Top 20 Best-Value International Single-Country Travel eSIM Markets (Lowest USD/GB)
 
-*Filtered to overseas single-country routes (excluding Greater China and sanctioned jurisdictions); full live 102-route index remains available in `data/esim_price_benchmark.{csv,json}`.*
+*Zero-leak international dataset (`93` routes / `6,299` plans in `data/esim_price_benchmark.{csv,json}`); regional & restricted jurisdictions excluded automatically.*
 
 | Rank | Country | Best Cost / GB | 5GB Tier | 10GB Tier | Daypass Unlimited | Local Partner Carriers |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -85,13 +85,13 @@ Maintained and published under **Creative Commons Attribution 4.0 International 
 | [`data/esim_price_benchmark.csv`](data/esim_price_benchmark.csv) | CSV (RFC 4180) | All active routes ranked by lowest filtered USD/GB with 5GB/10GB/20GB tiers, 5G flag, Daypass Unlimited flag, carriers & measured latency |
 | [`data/esim_price_benchmark.json`](data/esim_price_benchmark.json) | JSON | Full structured payload including API version, timestamp, methodology, global median, regional summaries, Top 20 list, and every route object |
 | [`scripts/update_benchmark.py`](scripts/update_benchmark.py) | Python 3 | Zero-dependency updater executed daily by GitHub Actions at `06:00 UTC` |
-| [`summary/2027-regional-summary.json`](summary/2027-regional-summary.json) | JSON | Lightweight regional medians, basket medians (`5/10/20GB`) & Balkans arbitrage snapshot (`v3.3.179.3`) |
+| [`summary/2027-regional-summary.json`](summary/2027-regional-summary.json) | JSON | Auto-synced regional medians, basket medians (`5/10/20GB`) & Balkans arbitrage snapshot (`93` intl routes) |
 | [`CITATION.cff`](CITATION.cff) | CFF 1.2.0 | Machine-readable academic citation enabling GitHub's native *Cite this repository* button |
 
 ## 2027 Empirical Reports (CC-BY-4.0, Quotable Research)
 
 - **[Europe's Non-EU Roaming Cliff (2027 Open Dataset Analysis)](reports/2027-europe-non-eu-roaming-cliff.md)** — Same-duration `30d-vs-30d` (`11.14×–12.92×`) and route-floor (`15.24×–16.22×`) comparison of Bosnia & Herzegovina vs. the Balkans 9-country pass, plus Switzerland, UK, Turkey, Norway, Iceland, and pan-European passes.
-- **[Uncapped vs. Speed-Capped & Daily-FUP Travel eSIMs (2027 Audit)](reports/2027-unlimited-fup-vs-uncapped-audit.md)** — Four-tier taxonomy (Fixed Pool vs. Daily-FUP `384kbps` vs. `5–10 Mbps` cap vs. True Uncapped `Daypass Unlimited`), regional availability breakdown (`38 / 103` routes in the `v3.3.179` snapshot; `38 / 102` live), and 5-day break-even analysis.
+- **[Uncapped vs. Speed-Capped & Daily-FUP Travel eSIMs (2027 Audit)](reports/2027-unlimited-fup-vs-uncapped-audit.md)** — Four-tier taxonomy (Fixed Pool vs. Daily-FUP `384kbps` vs. `5–10 Mbps` cap vs. True Uncapped `Daypass Unlimited`), regional availability breakdown (`38 / 103` in the `v3.3.179` snapshot; `33 / 93` in the filtered international dataset), and 5-day break-even analysis.
 
 ## Technical Research & Engineering Breakdowns
 

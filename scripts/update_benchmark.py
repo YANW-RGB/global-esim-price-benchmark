@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Daily updater for the Global Travel eSIM Price & 5G Carrier Benchmark Dataset (CC-BY-4.0)."""
+"""Daily updater for the 2027 Global Travel eSIM Price & 5G Carrier Benchmark Dataset (CC-BY-4.0)."""
 import json
 import os
 import re
@@ -8,20 +8,24 @@ import urllib.request
 JSON_URL = "https://esim-home.com/api/esim-price-index.json"
 CSV_URL = "https://esim-home.com/api/esim-price-index.csv"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LOC_RE = re.compile(r"https://esim-home\.com/(?:zh|ja|ko|de|es|it|ru|ar)/product/")
 
 
 def fetch_text(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "GlobalEsimBenchmarkBot/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "GlobalEsimBenchmarkBot/2.0"})
     with urllib.request.urlopen(req, timeout=60) as resp:
         return resp.read().decode("utf-8")
 
 
 def main() -> None:
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
-    raw_json = re.sub(r"https://esim-home\\.com/(?:zh|ja|ko|de|es|it|ru|ar)/product/", "https://esim-home.com/product/", fetch_text(JSON_URL))
-    raw_csv = re.sub(r"https://esim-home\\.com/(?:zh|ja|ko|de|es|it|ru|ar)/product/", "https://esim-home.com/product/", fetch_text(CSV_URL))
+    raw_json = LOC_RE.sub("https://esim-home.com/product/", fetch_text(JSON_URL))
+    raw_csv = LOC_RE.sub("https://esim-home.com/product/", fetch_text(CSV_URL))
     idx = json.loads(raw_json)
-    assert idx.get("total_destinations", 0) >= 90, "Unexpected destination count"
+    dest_count = int(idx.get("total_destinations", 0))
+    plan_count = int(idx.get("total_plans", 0))
+    assert dest_count >= 90, f"Unexpected destination count: {dest_count}"
+    assert plan_count >= 1000, f"Unexpected plan count: {plan_count}"
 
     with open(os.path.join(ROOT, "data", "esim_price_benchmark.json"), "w", encoding="utf-8", newline="\n") as f:
         f.write(json.dumps(idx, ensure_ascii=False, indent=2) + "\n")
@@ -29,8 +33,12 @@ def main() -> None:
         f.write(raw_csv.replace("\r\n", "\n"))
 
     gen_date = idx["generated_at"][:10]
+    api_ver = idx.get("version", "live")
+    routes_5g = sum(1 for d in idx["destinations"] if d.get("has_5g"))
+    routes_unl = sum(1 for d in idx["destinations"] if d.get("has_unlimited"))
+
     reg_lines = [
-        "| Region | Destinations Tracked | Median Best Cost / GB (USD) | Avg Starting Price (USD) | Routes w/ Zero-FUP Unlimited |",
+        "| Region | Routes Tracked | Median Best Cost / GB (USD) | Avg Starting Price (USD) | Routes w/ Daypass Unlimited |",
         "| :--- | :---: | :---: | :---: | :---: |",
     ]
     for ra in idx["regional_averages"]:
@@ -39,7 +47,7 @@ def main() -> None:
         )
 
     top_lines = [
-        "| Rank | Country | Best Cost / GB | 5GB Tier | 10GB Tier | Zero-FUP Unlimited | Local Tier-1 Carriers |",
+        "| Rank | Country | Best Cost / GB | 5GB Tier | 10GB Tier | Daypass Unlimited | Local Partner Carriers |",
         "| :---: | :--- | :---: | :---: | :---: | :---: | :--- |",
     ]
     for i, tv in enumerate(idx["top_20_best_value"], 1):
@@ -52,10 +60,11 @@ def main() -> None:
 
     section = (
         f"<!-- BENCHMARK_START -->\n"
-        f"## Key Findings (Last Verified: `{gen_date}`)\n\n"
-        f"- **Total Active Retail Plans Benchmarked**: `{idx['total_plans']:,}` across `{idx['total_destinations']}` routes\n"
-        f"- **Global Median Best Cost per GB (Fixed Bundles >= 3GB)**: **`${idx['global_median_cost_per_gb_usd']:.2f} USD/GB`** (85%–92% cheaper than `$10–$12/day` legacy carrier international roaming)\n"
-        f"- **Lowest Single-Country Cost per GB Today**: **{idx['cheapest_single_country']['name']}** at **`${idx['cheapest_single_country']['min_cost_per_gb_usd']:.2f} USD/GB`**\n\n"
+        f"## Live Snapshot (Verified: `{gen_date}` · API `v{api_ver}`)\n\n"
+        f"- **Total Active Retail Plans Benchmarked**: `{plan_count:,}` across `{dest_count}` direct routes (`180+` countries & territories)\n"
+        f"- **5G-Enabled Routes**: `{routes_5g} / {dest_count}` · **Daypass Unlimited Routes**: `{routes_unl} / {dest_count}`\n"
+        f"- **Global Median Best Cost per GB** (fixed bundles `>= 3GB`, excluding `<5d` & `>=50GB` burst passes): **`${idx['global_median_cost_per_gb_usd']:.2f} USD/GB`** (typically 85%–92% cheaper than `$10–$12/day` legacy carrier roaming)\n"
+        f"- **Lowest Single-Country Cost per GB Today**: **{idx['cheapest_single_country']['name']}** at **`${idx['cheapest_single_country']['min_cost_per_gb_usd']:.2f} USD/GB`** (`10GB` tier: `${idx['cheapest_single_country']['price_10gb_usd']:.2f}`)\n\n"
         f"### Regional Cost-per-GB Averages (USD)\n\n"
         + "\n".join(reg_lines)
         + "\n\n### Top 20 Best-Value Single-Country Travel eSIM Markets (Lowest USD/GB)\n\n"
@@ -68,10 +77,15 @@ def main() -> None:
         with open(readme_path, "r", encoding="utf-8") as f:
             old_md = f.read()
         new_md = re.sub(r"<!-- BENCHMARK_START -->.*?<!-- BENCHMARK_END -->", section, old_md, flags=re.S)
+        new_md = re.sub(
+            r"https://img\.shields\.io/badge/Coverage-[^)]+",
+            f"https://img.shields.io/badge/Coverage-{dest_count}%20Routes%20%7C%20{plan_count:,}%20Plans-2563EB.svg".replace(",", "%2C"),
+            new_md,
+        )
         with open(readme_path, "w", encoding="utf-8", newline="\n") as f:
             f.write(new_md)
 
-    print(f"Updated benchmark: {idx['total_plans']} plans / {idx['total_destinations']} routes ({gen_date})")
+    print(f"Updated benchmark: {plan_count} plans / {dest_count} routes / v{api_ver} ({gen_date})")
 
 
 if __name__ == "__main__":

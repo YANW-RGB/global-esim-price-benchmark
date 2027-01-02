@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
   "title": "2027 Global Travel eSIM Regional Pricing Summary",
-  "api_version": "3.3.177",
-  "generated_at": "2027-01-02T08:09:40+00:00",
+  "api_version": "3.3.179",
+  "generated_at": "2027-01-02T12:05:25+00:00",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": "eSIM-Home (Hong Kong TeaLinkCoffee Technology Co., Limited, BRN: 77483312)",
@@ -15,7 +15,7 @@
     "total_routes": 103,
     "single_country_routes": 68,
     "regional_and_global_routes": 35,
-    "total_active_plans": 7907,
+    "total_active_plans": 7897,
     "routes_with_5g": 88,
     "routes_with_daypass_unlimited": 38,
     "outliers_below_0_08_usd_per_gb": 0,
@@ -74,7 +74,7 @@
       "region_label": "Multi-Country Regional",
       "destinations": 22,
       "median_cost_per_gb_usd": 1.1,
-      "avg_min_price_usd": 11.52,
+      "avg_min_price_usd": 11.62,
       "unlimited_routes": 10
     }
   ],
@@ -114,22 +114,22 @@
     {
       "destination": "Malaysia",
       "slug": "instant-4g-5g-connectivity-across-peninsular-and-borneomalaysia-esim-home",
-      "min_cost_per_gb_usd": 0.09,
-      "avg_cost_per_gb_usd": 0.55,
+      "min_cost_per_gb_usd": 0.39,
+      "avg_cost_per_gb_usd": 0.66,
       "price_5gb_usd": 3.24,
       "price_10gb_usd": 4.4,
       "price_20gb_usd": 7.87,
       "has_5g": true,
       "has_unlimited": false,
       "min_unlimited_daily_usd": null,
-      "plan_count": 194,
+      "plan_count": 193,
       "url": "https://esim-home.com/product/instant-4g-5g-connectivity-across-peninsular-and-borneomalaysia-esim-home/"
     },
     {
       "destination": "Singapore",
       "slug": "singapore",
-      "min_cost_per_gb_usd": 0.09,
-      "avg_cost_per_gb_usd": 0.51,
+      "min_cost_per_gb_usd": 0.39,
+      "avg_cost_per_gb_usd": 0.63,
       "price_5gb_usd": 3.24,
       "price_10gb_usd": 4.4,
       "price_20gb_usd": 7.87,
@@ -142,8 +142,8 @@
     {
       "destination": "Thailand",
       "slug": "thailand",
-      "min_cost_per_gb_usd": 0.09,
-      "avg_cost_per_gb_usd": 0.48,
+      "min_cost_per_gb_usd": 0.2,
+      "avg_cost_per_gb_usd": 0.58,
       "price_5gb_usd": 3.24,
       "price_10gb_usd": 4.4,
       "price_20gb_usd": 7.87,
@@ -157,14 +157,14 @@
       "destination": "Turkey",
       "slug": "turkey",
       "min_cost_per_gb_usd": 0.36,
-      "avg_cost_per_gb_usd": 0.82,
+      "avg_cost_per_gb_usd": 0.77,
       "price_5gb_usd": 3.05,
       "price_10gb_usd": 4.79,
       "price_20gb_usd": 7.12,
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 2.04,
-      "plan_count": 379,
+      "plan_count": 378,
       "url": "https://esim-home.com/product/turkey/"
     },
     {
@@ -192,7 +192,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 1.87,
-      "plan_count": 283,
+      "plan_count": 282,
       "url": "https://esim-home.com/product/japan/"
     },
     {

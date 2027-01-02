@@ -82,6 +82,8 @@ Maintained and published under **Creative Commons Attribution 4.0 International 
 | [`data/esim_price_benchmark.csv`](data/esim_price_benchmark.csv) | CSV (RFC 4180) | All active routes ranked by lowest filtered USD/GB with 5GB/10GB/20GB tiers, 5G flag, Daypass Unlimited flag, carriers & measured latency |
 | [`data/esim_price_benchmark.json`](data/esim_price_benchmark.json) | JSON | Full structured payload including API version, timestamp, methodology, global median, regional summaries, Top 20 list, and every route object |
 | [`scripts/update_benchmark.py`](scripts/update_benchmark.py) | Python 3 | Zero-dependency updater executed daily by GitHub Actions at `06:00 UTC` |
+| [`summary/2027-regional-summary.json`](summary/2027-regional-summary.json) | JSON | Lightweight regional medians, basket medians (`5/10/20GB`) & Balkans arbitrage snapshot (`v3.3.175`) |
+| [`CITATION.cff`](CITATION.cff) | CFF 1.2.0 | Machine-readable academic citation enabling GitHub's native *Cite this repository* button |
 
 ## Technical Research & Engineering Breakdowns
 

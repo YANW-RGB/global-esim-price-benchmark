@@ -1,19 +1,21 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "title": "2027 Global Travel eSIM Regional Pricing Summary",
-  "api_version": "3.3.175",
-  "generated_at": "2027-01-02T06:05:55+00:00",
+  "api_version": "3.3.176",
+  "generated_at": "2027-01-02T07:06:11+00:00",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": "eSIM-Home (Hong Kong TeaLinkCoffee Technology Co., Limited, BRN: 77483312)",
   "source_json": "https://esim-home.com/api/esim-price-index.json",
   "interactive_index": "https://esim-home.com/global-esim-price-index/",
   "remote_mcp_endpoint": "https://esim-home.com/api/mcp",
+  "openapi_spec": "https://esim-home.com/api/openapi.json",
+  "daily_pass_annotations_fixed_in_v33176": 287,
   "global_metrics": {
     "total_routes": 103,
     "single_country_routes": 67,
     "regional_and_global_routes": 35,
-    "total_active_plans": 7912,
+    "total_active_plans": 7919,
     "routes_with_5g": 88,
     "routes_with_daypass_unlimited": 38,
     "outliers_below_0_08_usd_per_gb": 0,
@@ -33,7 +35,7 @@
       }
     }
   },
-  "methodology": "min_cost_per_gb_usd reflects the lowest USD/GB among fixed-GB bundles >= 3GB, excluding short-validity (<5 days) mega-cap (>=50GB) burst passes.",
+  "methodology": "min_cost_per_gb_usd reflects the lowest USD/GB among fixed-GB bundles >= 3GB, excluding short-validity (<5 days) mega-cap (>=50GB) burst passes. v3.3.176 corrected 287 daily-pass dataCapPer annotations across 6 multi-country routes.",
   "regional_averages": [
     {
       "region": "asia",
@@ -55,7 +57,7 @@
       "region": "americas",
       "region_label": "Americas & Oceania",
       "destinations": 14,
-      "median_cost_per_gb_usd": 1.72,
+      "median_cost_per_gb_usd": 1.55,
       "avg_min_price_usd": 4.87,
       "unlimited_routes": 8
     },
@@ -99,6 +101,11 @@
     "single_10gb_usd": 118.71,
     "single_20gb_usd": 220.46,
     "single_min_usd_per_gb": 10.17,
+    "same_duration_30d_multiples": {
+      "5gb": 11.14,
+      "10gb": 12.58,
+      "20gb": 12.92
+    },
     "price_multiple_at_5gb": 15.24,
     "price_multiple_at_10gb": 16.13,
     "price_multiple_at_20gb": 16.22
@@ -185,7 +192,7 @@
       "has_5g": true,
       "has_unlimited": true,
       "min_unlimited_daily_usd": 1.87,
-      "plan_count": 275,
+      "plan_count": 282,
       "url": "https://esim-home.com/product/japan/"
     },
     {

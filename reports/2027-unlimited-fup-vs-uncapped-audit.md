@@ -1,9 +1,9 @@
 # Uncapped vs. Speed-Capped & Daily-FUP Travel eSIMs (2027 Audit)
 
-**Published:** `2027-01-02` · **API Baseline:** `v3.3.175` (`7,912` active retail prepaid plans across `103` direct routes)  
+**Published:** `2027-01-02` · **API Baseline:** `v3.3.176` (`7,919` active retail prepaid plans across `103` direct routes)  
 **License:** `CC-BY-4.0` · **Source Data:** [`data/esim_price_benchmark.json`](../data/esim_price_benchmark.json) · [`CSV`](../data/esim_price_benchmark.csv) · [`Interactive Index`](https://esim-home.com/global-esim-price-index/)
 
-> **Scope Note:** Across all **`103`** live routes in `v3.3.175`, exactly **`38`** routes expose a dedicated `Daypass Unlimited` tier (and `65` routes offer only fixed-GB or daily-capped plans). To maintain a strictly international dataset view, **36 international routes** are tabulated in Section 3 below (two Greater China routes in the full JSON feed are omitted from the featured table; totals remain exact to the live API).
+> **Scope Note:** Across all **`103`** live routes in `v3.3.176`, exactly **`38`** routes expose a dedicated `Daypass Unlimited` tier (and `65` routes offer only fixed-GB or daily-capped plans). To maintain a strictly international dataset view, **36 international routes** are tabulated in Section 3 below (two Greater China routes in the full JSON feed are omitted from the featured table; totals remain exact to the live API).
 
 ---
 
@@ -25,7 +25,7 @@ Retail travel eSIMs marketed as "unlimited" typically fall into one of four tech
 
 ---
 
-## 2. Regional Spread of `Daypass Unlimited` Availability (`v3.3.175`)
+## 2. Regional Spread of `Daypass Unlimited` Availability (`v3.3.176`)
 
 | Region | Total Routes | Routes w/ `Daypass Unlimited` | Share | Regional Median Best `$/GB` (Fixed `>=3GB`) |
 | :--- | :---: | :---: | :---: | :---: |
@@ -42,14 +42,14 @@ Retail travel eSIMs marketed as "unlimited" typically fall into one of four tech
 
 ## 3. Complete International `Daypass Unlimited` Daily-Floor Table (`36` International Routes, USD)
 
-Sorted by lowest `min_unlimited_daily_usd` (best daily rate across active durations on the route as of `2027-01-02`, `API v3.3.175`):
+Sorted by lowest `min_unlimited_daily_usd` (best daily rate across active durations on the route as of `2027-01-02`, `API v3.3.176`):
 
 | Route | Region | Unlimited Floor / Day | Fixed `10GB` Floor | 5G | Plans | Measured Ping |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | Global Orange World (Voice) | Multi-Country Regional | `$0.97` | — | No | 3 | `30 ms (Global)` |
 | South Korea (SKT + 010 Voice) | Asia-Pacific | `$1.26` | — | Yes | 22 | `12 ms (Seoul)` |
 | South Korea | Asia-Pacific | `$1.82` | `$6.29` | Yes | 110 | `17 ms (Seoul)` |
-| Japan | Asia-Pacific | `$1.87` | `$5.14` | Yes | 275 | `18 ms (Tokyo)` |
+| Japan | Asia-Pacific | `$1.87` | `$5.14` | Yes | 282 | `18 ms (Tokyo)` |
 | Turkey | Europe | `$2.04` | `$4.79` | Yes | 379 | `22 ms (Istanbul)` |
 | Singapore + Malaysia + Thailand | Multi-Country Regional | `$2.41` | `$4.73` | Yes | 310 | `20 ms (SE Asia)` |
 | Southeast Asia (5 Countries) | Multi-Country Regional | `$2.46` | `$6.72` | Yes | 192 | `16 ms (SEA)` |
@@ -104,6 +104,6 @@ Sorted by lowest `min_unlimited_daily_usd` (best daily rate across active durati
   year         = {2027},
   publisher    = {Hong Kong TeaLinkCoffee Technology Co., Limited},
   url          = {https://github.com/YANW-RGB/global-esim-price-benchmark/blob/main/reports/2027-unlimited-fup-vs-uncapped-audit.md},
-  note         = {Live API v3.3.175 (7,912 plans across 103 routes), CC-BY-4.0}
+  note         = {Live API v3.3.176 (7,919 plans across 103 routes), CC-BY-4.0}
 }
 ```

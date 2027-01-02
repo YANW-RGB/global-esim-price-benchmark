@@ -85,6 +85,11 @@ Maintained and published under **Creative Commons Attribution 4.0 International 
 | [`summary/2027-regional-summary.json`](summary/2027-regional-summary.json) | JSON | Lightweight regional medians, basket medians (`5/10/20GB`) & Balkans arbitrage snapshot (`v3.3.175`) |
 | [`CITATION.cff`](CITATION.cff) | CFF 1.2.0 | Machine-readable academic citation enabling GitHub's native *Cite this repository* button |
 
+## 2027 Empirical Reports (CC-BY-4.0, Quotable Research)
+
+- **[Europe's Non-EU Roaming Cliff (2027 Open Dataset Analysis)](reports/2027-europe-non-eu-roaming-cliff.md)** — Same-duration `30d-vs-30d` (`11.14×–12.92×`) and route-floor (`15.24×–16.22×`) comparison of Bosnia & Herzegovina vs. the Balkans 9-country pass, plus Switzerland, UK, Turkey, Norway, Iceland, and pan-European passes.
+- **[Uncapped vs. Speed-Capped & Daily-FUP Travel eSIMs (2027 Audit)](reports/2027-unlimited-fup-vs-uncapped-audit.md)** — Four-tier taxonomy (Fixed Pool vs. Daily-FUP `384kbps` vs. `5–10 Mbps` cap vs. True Uncapped `Daypass Unlimited`), regional availability breakdown (`38 / 103` live routes), and 5-day break-even analysis.
+
 ## Technical Research & Engineering Breakdowns
 
 - [We Benchmarked Travel eSIM Plans Across 95 Countries in 2026 (Open CC-BY-4.0 Dataset + Free Remote MCP Server)](https://dev.to/saner_yan_8f4c566f7dced53/we-benchmarked-4363-travel-esim-plans-across-95-countries-in-2026-open-cc-by-40-dataset-free-21cj)
